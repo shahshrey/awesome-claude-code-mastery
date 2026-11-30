@@ -323,6 +323,7 @@
 | 🔧 [claude-plugins.dev](https://claude-plugins.dev/) | Community-maintained marketplace with 6,000+ public skills |
 | 🔧 [ClaudePluginHub](https://www.claudepluginhub.com/marketplaces/) | Hub with 9,000+ plugins and skills across multiple marketplaces |
 | 🔧 [claudecodemarketplace.net](https://claudecodemarketplace.net/marketplace) | Community submissions marketplace — aggregates known collections from the ecosystem |
+| 🔧 [superintelligence-plugins.com](https://superintelligence-plugins.com/) | **246** MCP servers, plugins and skills ranked by first-hand developer posts on Reddit, HN and GitHub (of **1,276** tracked); quotes verified against source |
 
 #### Notable GitHub Marketplaces
 
