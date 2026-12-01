@@ -504,6 +504,7 @@
 | 🔧 [humanplane/homunculus](https://github.com/humanplane/homunculus) | 297 | Watches how you work, learns your patterns, evolves itself to help you better |
 | 🔧 [closedloop-ai/claude-plugins](https://github.com/closedloop-ai/claude-plugins) | 75 | Plan-first software delivery plugins for multi-agent workflows |
 | 🔧 [jakemarsh/ccthread](https://github.com/jakemarsh/ccthread) | 0 | Read, search, and have Claude summarize your Claude Code conversation logs from the CLI |
+| 🔧 [tekliner/improvado-mcp](https://github.com/tekliner/improvado-mcp) | 0 | Claude Code plugin for the hosted Improvado MCP server; queries Google Ads, Meta Ads, LinkedIn Ads and GA4 data in an Improvado workspace (paid account required) |
 
 ### Tutorials & Guides
 
