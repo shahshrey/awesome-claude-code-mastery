@@ -868,6 +868,7 @@
 - 📗 [Claude Cowork Scheduled Tasks: 6 Ways I Automated My Work - Substack](https://aiblewmymind.substack.com/p/claude-cowork-scheduled-tasks-6-ways)
 - 📗 [Schedule an Automated Subagent - Hands-on AI Cookbook](https://handsonai.info/platforms/claude/questions/how-do-i-schedule-an-automated-claude-subagent/)
 - 📗 [Task Automation with Claude Code - Developer Toolkit](https://developertoolkit.ai/en/claude-code/lessons/automation/)
+- 📗 [Claude Code Routines for the Finance Close: Scheduled Bank Reconciliation Draft with a Guard Script - Agents Finance](https://agentsfinance.io/entries/guide-claude-code-routines-finance-close-controls-2026/)
 
 #### Tools
 
