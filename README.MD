@@ -504,6 +504,7 @@
 | 🔧 [humanplane/homunculus](https://github.com/humanplane/homunculus) | 297 | Watches how you work, learns your patterns, evolves itself to help you better |
 | 🔧 [closedloop-ai/claude-plugins](https://github.com/closedloop-ai/claude-plugins) | 75 | Plan-first software delivery plugins for multi-agent workflows |
 | 🔧 [jakemarsh/ccthread](https://github.com/jakemarsh/ccthread) | 0 | Read, search, and have Claude summarize your Claude Code conversation logs from the CLI |
+| 🔧 [AssetFeed](https://github.com/assetfeed/claude-plugins) | 0 | Claude Code plugin: AI text check, image OCR and the AssetFeed MCP server. |
 
 ### Tutorials & Guides
 
