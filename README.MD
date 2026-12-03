@@ -1405,6 +1405,7 @@
 | 🔧 [AfreenLikeCaffeine/claude-prayer-statusline](https://github.com/AfreenLikeCaffeine/claude-prayer-statusline) | 9 | Islamic prayer time countdown |
 | 🔧 [danjdewhurst/cc-status-line](https://github.com/danjdewhurst/cc-status-line) | 6 | Catppuccin Frappe theme |
 | 🔧 [alonw0/claude-monitor-esp32](https://github.com/alonw0/claude-monitor-esp32) | 7 | Physical OLED display on ESP32 hardware |
+| 🔧 [useorpheus/orpheus-statusline](https://github.com/useorpheus/orpheus-statusline) | 0 | 5-hour and weekly usage limits with reset times; also a plugin and mod with `/orpheus-usage`, no network calls |
 
 #### Tmux Integrations
 
