@@ -504,7 +504,7 @@
 | 🔧 [humanplane/homunculus](https://github.com/humanplane/homunculus) | 297 | Watches how you work, learns your patterns, evolves itself to help you better |
 | 🔧 [closedloop-ai/claude-plugins](https://github.com/closedloop-ai/claude-plugins) | 75 | Plan-first software delivery plugins for multi-agent workflows |
 | 🔧 [jakemarsh/ccthread](https://github.com/jakemarsh/ccthread) | 0 | Read, search, and have Claude summarize your Claude Code conversation logs from the CLI |
-| :wrench: [Pipeyield/google-ads-search-terms-review](https://github.com/Pipeyield/google-ads-search-terms-review) | 0 | Reviews a Google Ads search terms export, suggests negative keywords and checks them for literal conflicts with protected searches and the keywords you supply. Needs an assistant that can run Python 3.10+ on your computer. No Pipeyield account. |
+| :wrench: [Pipeyield](https://github.com/Pipeyield/pipeyield-review) | 0 | Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. |
 
 ### Tutorials & Guides
 
