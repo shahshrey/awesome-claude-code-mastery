@@ -135,6 +135,7 @@
 - 📚 [Intro to Claude AI - Coursera](https://www.coursera.org/learn/intro-to-claude-ai)
 - 📚 [Claude Code: Software Engineering with Generative AI Agents - Coursera](https://www.coursera.org/learn/claude-code)
 - 📚 [Claude Code: Building Faster with AI, from Prototype to Prod - Udemy](https://medium.com/javarevisited/top-5-udemy-courses-to-learn-claude-code-and-claude-ai-in-2025-7a0695c991af)
+- 📚 [Questerm](https://questerm.com) *(Free)* — Browser game for practicing Claude Code in a simulated terminal.
 
 ### Beginner Tutorials
 
