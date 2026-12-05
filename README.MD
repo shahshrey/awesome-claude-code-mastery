@@ -331,6 +331,7 @@ Earlier in 2026:
 | 🔧 [EricJujianZou/rederive](https://github.com/EricJujianZou/rederive) | 666 | Learn a codebase by re-deriving its design decisions yourself. A Claude Code skill. |
 | 🔧 [Socialpranker/deepdive](https://github.com/Socialpranker/deepdive) | 367 | Deepdive skill for Claude Code — 12-phase research pipeline: plan-review gate, parallel sub-agent search, claims-ledger triangulation with dissent protection,… |
 | 🔧 [secondsky/claude-skills](https://github.com/secondsky/claude-skills) | 248 | Production-ready skills for Claude Code CLI - Cloudflare, React, Tailwind v4, and AI integrations |
+| 🔧 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2.6k+ | Motion graphics and video skills for Claude Code: kinetic typography, explainers, data animation and lower thirds (MIT) |
 
 | Tool | Description |
 |------|-------------|
