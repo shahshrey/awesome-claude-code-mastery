@@ -1,0 +1,23 @@
+name: Report a broken or outdated link
+description: A link is dead, a repo moved or was archived, or an entry is out of date
+title: "Fix: "
+labels: ["maintenance"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The name or section of the entry in the README
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link that is broken or outdated
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong?
+      description: For example a 404, a renamed repo, an archived repo, or a project that is no longer maintained. Add the new link if you know it.
