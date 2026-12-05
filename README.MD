@@ -11,50 +11,42 @@
 
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"></a>
-  <a href="http://creativecommons.org/publicdomain/zero/1.0/"><img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0-1.0"></a>
-  <a href="https://github.com/shahshrey/awesome-claude-code-resources/stargazers"><img src="https://img.shields.io/github/stars/shahshrey/awesome-claude-code-resources?style=social" alt="GitHub stars"></a>
+  <a href="https://github.com/shahshrey/awesome-claude-code-mastery/stargazers"><img src="https://img.shields.io/github/stars/shahshrey/awesome-claude-code-mastery?style=flat&logo=github" alt="GitHub stars"></a>
+  <a href="https://github.com/shahshrey/awesome-claude-code-mastery/commits/main"><img src="https://img.shields.io/github/last-commit/shahshrey/awesome-claude-code-mastery?style=flat" alt="Last commit"></a>
+  <a href="https://github.com/shahshrey/awesome-claude-code-mastery/actions/workflows/link-checker.yml"><img src="https://github.com/shahshrey/awesome-claude-code-mastery/actions/workflows/link-checker.yml/badge.svg" alt="Link check"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat" alt="PRs welcome"></a>
+  <a href="https://creativecommons.org/publicdomain/zero/1.0/"><img src="https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg?style=flat" alt="License: CC0-1.0"></a>
 </p>
+
+**A curated list of Claude Code resources: official docs, skills, plugins, subagents, hooks, MCP servers, SDKs, and tutorials.**
+
+Every entry is official, has 40+ GitHub stars, or is well established.
 
 <p>
-  <a href="https://www.anthropic.com"><img src="https://img.shields.io/badge/Anthropic-Claude%20Code-D97757?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJMMiAxMmwxMCAxMCAxMC0xMEwxMiAyem0wIDMuNDFMMTguNTkgMTIgMTIgMTguNTkgNS40MSAxMiAxMiA1LjQxeiIvPjwvc3ZnPg==&logoColor=white" alt="Anthropic"></a>
-  <a href="https://code.claude.com"><img src="https://img.shields.io/badge/Claude-Code-D97757?style=for-the-badge" alt="Claude Code"></a>
+  <a href="https://shahshrey.github.io/awesome-claude-code-mastery/"><strong>Website</strong></a> ·
+  <a href="CONTRIBUTING.md"><strong>Contribute</strong></a> ·
+  <a href="https://github.com/shahshrey/awesome-claude-code-mastery/issues"><strong>Report an issue</strong></a> ·
+  <a href="https://github.com/shahshrey/awesome-claude-code-mastery/discussions"><strong>Discussions</strong></a>
 </p>
-
-**A curated list of awesome Claude Code resources, tools, tutorials, and community content!** 🚀
-
-*Your comprehensive guide to mastering Claude Code — the agentic coding tool from Anthropic*
-
-<p>
-  <a href="https://shahshrey.github.io/awesome-claude-code-resources"><strong>🌐 View Website</strong></a> ·
-  <a href="CONTRIBUTING.md"><strong>🤝 Contribute</strong></a> ·
-  <a href="https://github.com/shahshrey/awesome-claude-code-resources/issues"><strong>🐛 Report Issue</strong></a>
-</p>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
 
 </div>
 
-## 📖 Emoji Legend
-
-> Throughout this list, you'll see emojis next to each resource. Here's what each means:
-
-| Emoji | Meaning |
-|:-----:|---------|
-| 📁 | Documentation |
-| 📚 | Course, book, or collection of resources |
-| 📗 | Article or written tutorial |
-| 🎬 | Video resource (YouTube, video course, etc.) |
-| 🔧 | Tool or utility |
-| 💡 | Community resource or discussion |
-
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
+
+## Why this list
+
+- **Organized by what you want to do.** Learn the basics, add skills and plugins, run several agents at once, wire up hooks and MCP servers, or script Claude Code from the SDK and CI.
+- **A stated quality bar.** A resource gets in if it is official, has 40+ GitHub stars, or is well established. The rule is public, so you know why something is here or not.
+- **Official sources first.** Anthropic docs, the plugin directory, and the open Agent Skills standard come before community work.
+- **Kept alive.** A link checker runs on every change to the list and once a month. Dead links and renamed repos get fixed.
+
+## How to contribute
+
+Open a pull request that adds one resource, in alphabetical order, in the right section. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the format and the 40+ stars, official, or well-established bar. You can also [start a discussion](https://github.com/shahshrey/awesome-claude-code-mastery/discussions) to ask whether something fits before you submit it. If this list saved you time, a star helps other people find it.
 
 ## 📋 Contents
 
-- [🏛️ Official Resources](#-official-resources)
+- [🏛️ Official Resources](#️-official-resources)
 - [📚 Getting Started & Learning](#-getting-started--learning)
 - [🎯 Skills](#-skills)
 - [🧩 Plugins](#-plugins)
@@ -76,6 +68,23 @@
 - [💰 Free & Budget Usage](#-free--budget-usage)
 - [🤝 Alternative Coding Agents](#-alternative-coding-agents)
 - [👥 Community](#-community)
+- [💖 Contributing](#-contributing)
+- [📜 License](#-license)
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
+
+## 📖 Emoji Legend
+
+> Throughout this list, you'll see emojis next to each resource. Here's what each means:
+
+| Emoji | Meaning |
+|:-----:|---------|
+| 📁 | Documentation |
+| 📚 | Course, book, or collection of resources |
+| 📗 | Article or written tutorial |
+| 🎬 | Video resource (YouTube, video course, etc.) |
+| 🔧 | Tool or utility |
+| 💡 | Community resource or discussion |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
 
