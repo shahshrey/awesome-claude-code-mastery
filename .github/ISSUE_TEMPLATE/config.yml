@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask whether something fits
+    url: https://github.com/shahshrey/awesome-claude-code-mastery/discussions
+    about: Not sure if a resource meets the bar? Ask in Discussions first.
