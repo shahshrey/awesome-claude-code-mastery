@@ -777,6 +777,7 @@ Earlier in 2026:
 | 🔧 [techjarves/Mobile-Harness](https://github.com/techjarves/Mobile-Harness) | 932 | Claude Code on Android:  AI-powered mobile coding IDE for Android — chat with a coding agent, run Linux commands, edit files, review diffs, and preview web apps… |
 | 🔧 [AkaraChen/cc-remote](https://github.com/AkaraChen/cc-remote) | 392 | Claude Code with the model on a remote host and the tools on your machine |
 | 🔧 [makushingu/harness-maxxing](https://github.com/makushingu/harness-maxxing) | 227 | Self-hosted web control room for Claude Code: persistent sessions, memory, scheduled jobs, Telegram and voice on your own server. Free and fair source (source-available). |
+| 🔧 [gal064/muxflow](https://github.com/gal064/muxflow) | 125 | Remote-first tmux IDE with Claude Code notifications on desktop and Android, voice replies, and screenshot paste over SSH |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
 
