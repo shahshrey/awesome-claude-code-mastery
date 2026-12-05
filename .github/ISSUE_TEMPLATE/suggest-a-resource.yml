@@ -1,0 +1,38 @@
+name: Suggest a resource
+description: Propose a tool, tutorial, plugin, skill, or other Claude Code resource for the list
+title: "Add: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A resource is added only if it is **official**, has **40+ GitHub stars**, or is **well established**. A pull request is the fastest route. Open this issue if you cannot send one.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section of the list
+      placeholder: Skills, Plugins, Hooks & Automation, MCP, and so on
+  - type: dropdown
+    id: bar
+    attributes:
+      label: Which part of the bar does it meet?
+      options:
+        - Official resource
+        - Repo with 40+ GitHub stars
+        - Well established (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What is it, and why does it belong here?
+      description: Two or three sentences. Say what it does for Claude Code users.
+    validations:
+      required: true
