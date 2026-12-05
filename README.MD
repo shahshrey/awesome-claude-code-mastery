@@ -170,12 +170,12 @@ Earlier in 2026:
 | 🔧 [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | 3.8k+ | AI-powered security review GitHub Action using Claude |
 | 🔧 [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | 6.3k+ | Official GitHub Action for Claude Code in CI/CD pipelines |
 | 🔧 [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 8.8k+ | Official plugins for knowledge workers in Claude Cowork (Sales, Marketing, Legal, Finance, HR, etc.) |
-| 🔧 [anthropics/financial-services-plugins](https://github.com/anthropics/financial-services-plugins) | 5.6k+ | Official plugins for financial services workflows (wealth management, equity research, investment banking) |
+| 🔧 [anthropics/financial-services](https://github.com/anthropics/financial-services) | 41k+ | Official plugins for financial services workflows (wealth management, equity research, investment banking) |
 | 🔧 [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | 259 | Official Claude Code marketplace for life sciences research and bioinformatics |
 | 📚 [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | 35k+ | Collection of notebooks/recipes showcasing effective ways of using Claude |
 | 📚 [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | 33k+ | Anthropic's Interactive Prompt Engineering Tutorial |
 | 📚 [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 15k+ | Projects to help developers quickly get started building with Claude API |
-| 🔧 [anthropic-experimental/sandbox-runtime](https://github.com/anthropic-experimental/sandbox-runtime) | 3.4k+ | Lightweight sandboxing tool for filesystem and network restrictions |
+| 🔧 [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | 7.4k+ | Lightweight sandboxing tool for filesystem and network restrictions |
 | 📚 [anthropics/original_performance_takehome](https://github.com/anthropics/original_performance_takehome) | 3.6k+ | Anthropic's original performance take-home, open for you to try |
 
 ### Course
@@ -230,7 +230,7 @@ Earlier in 2026:
 |------------|-------|-------------|
 | 📚 [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 17k+ | Practice made Claude perfect — curated best practices |
 | 📚 [zebbern/claude-code-guide](https://github.com/zebbern/claude-code-guide) | 3.6k+ | Setup, commands, workflows, agents, skills & tips-n-tricks |
-| 📚 [decodingai-magazine/building-a-coding-agent-from-scratch-course](https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course) | 1.2k+ | Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles, 6 videos, 1 codebase. |
+| 📚 [itsdecodingai/building-a-coding-agent-from-scratch-course](https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course) | 1.3k+ | Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles, 6 videos, 1 codebase. |
 | 📚 [justxor/claude-code-pro-course](https://github.com/justxor/claude-code-pro-course) | 352 | Claude Code PRO — полный курс и гайд на русском: CLAUDE.md, settings, skills, subagents, hooks, MCP, плагины, CI. 8 лабораторных, библиотека промптов и готовый… |
 | 📚 [ai-hero-dev/ai-coding-crash-course](https://github.com/ai-hero-dev/ai-coding-crash-course) | 221 | Exercise repo for the AI Coding Crash Course with Claude Code (aihero.dev) |
 
@@ -303,9 +303,9 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
-| 📚 [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 11k+ | 300+ agent skills compatible with Claude Code, Codex, and more |
+| 📚 [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 37k+ | 300+ agent skills compatible with Claude Code, Codex, and more |
 | 📚 [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) | 7.5k+ | Curated list of Claude Skills |
-| 📚 [VoltAgent/awesome-claude-skills](https://github.com/VoltAgent/awesome-claude-skills) | 11k+ | Awesome collection of Claude Skills and resources |
+| 📚 [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 37k+ | Awesome collection of Claude Skills and resources |
 | 📚 [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) | 3k+ | Skills for AI coding agents (Claude, Codex, Copilot, VS Code) |
 
 ### Core Libraries
@@ -323,7 +323,7 @@ Earlier in 2026:
 |------------|-------|-------------|
 | 🔧 [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 42k+ | Design intelligence for professional UI/UX across platforms |
 | 🔧 [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 11k+ | Convert docs, GitHub repos, and PDFs into Claude skills |
-| 🔧 [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | 15k+ | Ready-to-use scientific skills for Claude |
+| 🔧 [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59k+ | Ready-to-use scientific skills for Claude |
 | 🔧 [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 16k+ | Manus-style persistent markdown planning |
 | 🔧 [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) | 3.9k+ | Give your agent ability to use a web browser |
 | 🔧 [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) | 3.5k+ | n8n skillset for building flawless workflows |
@@ -331,8 +331,7 @@ Earlier in 2026:
 | 🔧 [solana-foundation/solana-dev-skill](https://github.com/solana-foundation/solana-dev-skill) | 398 | Solana blockchain development skill |
 | 🔧 [Aaronontheweb/dotnet-skills](https://github.com/Aaronontheweb/dotnet-skills) | 608 | .NET development skills |
 | 🔧 [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 14k+ | Marketing skills — CRO, copywriting, SEO, analytics, and growth engineering |
-| 🔧 [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) | 2.9k+ | Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP |
-| 🔧 [jangtrinh/design-os](https://github.com/jangtrinh/design-os) | 37 | Free design skills and CLI: describe the UI in plain words, get web, SwiftUI or Figma-compatible output checked by deterministic taste and accessibility gates (source-available, PolyForm Shield) |
+| 🔧 [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4.3k+ | Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP |
 | 🔧 [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | 2k+ | Epic Games' Unreal Engine skills packaged as a Claude Code plugin |
 | 🔧 [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 56.8k+ | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
 | 🔧 [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | 6.4k+ | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English. |
@@ -341,6 +340,8 @@ Earlier in 2026:
 | 🔧 [Socialpranker/deepdive](https://github.com/Socialpranker/deepdive) | 367 | Deepdive skill for Claude Code — 12-phase research pipeline: plan-review gate, parallel sub-agent search, claims-ledger triangulation with dissent protection,… |
 | 🔧 [secondsky/claude-skills](https://github.com/secondsky/claude-skills) | 248 | Production-ready skills for Claude Code CLI - Cloudflare, React, Tailwind v4, and AI integrations |
 | 🔧 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2.6k+ | Motion graphics and video skills for Claude Code: kinetic typography, explainers, data animation and lower thirds (MIT) |
+
+### Generators & Tools
 
 | Tool | Description |
 |------|-------------|
@@ -359,7 +360,6 @@ Earlier in 2026:
 | Platform | Description |
 |----------|-------------|
 | 📁 [Claude Plugins Directory - claude.com/plugins](https://claude.com/plugins) | Official Anthropic-curated plugin directory — 75+ reviewed plugins for Claude Code and Cowork; submit via [clau.de/plugin-directory-submission](https://clau.de/plugin-directory-submission) |
-| 🔧 [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 12k+ The official, Anthropic-managed GitHub marketplace — install via `/plugin install {name}@claude-plugin-directory` |
 
 #### Web Discovery Platforms
 
@@ -371,15 +371,13 @@ Earlier in 2026:
 | 🔧 [SkillSignal](https://skillsignal.cc/) | Free, source-traceable Agent Skills directory with exact upstream files, pinned commits, maintenance, compatibility, documentation quality, and static risk indicators |
 | 🔧 [lobehub.com/skills](https://lobehub.com/en/skills) | **211k+** skills marketplace — open SKILL.md standard with ratings, install counts, and category browsing |
 | 🔧 [awesomeclaudeplugins.com](https://awesomeclaudeplugins.com/) | Automated collection tracking **22k+** plugins across 7,413 GitHub repos with adoption metrics |
-| 🔧 [claude-plugins.dev](https://claude-plugins.dev/) | Community-maintained marketplace with 6,000+ public skills |
 | 🔧 [ClaudePluginHub](https://www.claudepluginhub.com/marketplaces/) | Hub with 9,000+ plugins and skills across multiple marketplaces |
-| 🔧 [claudecodemarketplace.net](https://claudecodemarketplace.net/marketplace) | Community submissions marketplace — aggregates known collections from the ecosystem |
 
 #### Notable GitHub Marketplaces
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
-| 🔧 [ComposioHQ/awesome-claude-plugins](https://github.com/ComposioHQ/awesome-claude-plugins) | 1.2k+ | Curated list of plugins for Claude Code — commands, agents, hooks, and MCP servers |
+| 🔧 [composio-community/awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins) | 2k+ | Curated list of plugins for Claude Code — commands, agents, hooks, and MCP servers |
 | 🔧 [quemsah/awesome-claude-plugins](https://github.com/quemsah/awesome-claude-plugins) | 181 | Source repo for awesomeclaudeplugins.com — automated plugin adoption metrics |
 | 🔧 [Chat2AnyLLM/awesome-claude-plugins](https://github.com/Chat2AnyLLM/awesome-claude-plugins) | 62 | Curated list of awesome Claude marketplaces and plugins with website |
 
@@ -480,14 +478,15 @@ Earlier in 2026:
 | 🔧 [context7](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/context7) | Documentation | Up-to-date code documentation for LLMs (by Upstash) |
 | 🔧 [playwright](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/playwright) | Testing | Browser automation and testing via Playwright MCP |
 | 🔧 [serena](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/serena) | Code Intelligence | Advanced code navigation and semantic search |
-| 🔧 [greptile](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/greptile) | Code Search | AI-powered codebase search and understanding |
-| 🔧 [supabase](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/supabase) | Infrastructure | Supabase database/auth integration |
 | 🔧 [firebase](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/firebase) | Infrastructure | Firebase integration via MCP |
-| 🔧 [stripe](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/stripe) | Payments | Stripe integration with best-practices skill |
-| 🔧 [slack](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/slack) | Communication | Slack integration via HTTP/OAuth MCP |
 | 🔧 [linear](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/linear) | Project Management | Linear issue tracking via MCP |
 | 🔧 [asana](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/asana) | Project Management | Asana integration via MCP |
 | 🔧 [laravel-boost](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/laravel-boost) | Framework | Laravel framework boost with best-practices skill |
+| 🔧 [discord](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord) | Communication | Discord channel for Claude Code with a messaging bridge and built-in access control |
+| 🔧 [telegram](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/telegram) | Communication | Telegram channel for Claude Code with a messaging bridge and built-in access control |
+| 🔧 [imessage](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/imessage) | Communication | iMessage channel for Claude Code (macOS) with built-in access control |
+| 🔧 [fakechat](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/fakechat) | Testing | Localhost iMessage-style web chat for Claude Code, a test surface with file upload and edits |
+| 🔧 [terraform](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/terraform) | Infrastructure | Terraform MCP server for Infrastructure as Code automation |
 | 🔧 [Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin) | Image & Video | Official vendor plugin from Kling AI, not in the `claude-plugins-official` marketplace. Hosted MCP server at `https://kling.ai/mcp/plugin`; OAuth and paid credits |
 
 > Additional official integrations in the marketplace: `atlassian` (Jira/Confluence), `notion`, `figma`, `vercel`, `sentry`
@@ -514,6 +513,11 @@ Earlier in 2026:
 | 🔧 [explanatory-output-style](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/explanatory-output-style) | Educational output mode with insights about implementation choices |
 | 🔧 [learning-output-style](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/learning-output-style) | Interactive learning mode for skill building |
 | 🔧 [example-plugin](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/example-plugin) | Reference implementation for plugin developers |
+| 🔧 [mcp-server-dev](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/mcp-server-dev) | Skills for designing and building MCP servers: deployment models, tool design, auth, and MCP apps |
+| 🔧 [code-modernization](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization) | Guided modernization for legacy codebases: assessment, business-rule mining, and an approved upgrade or rewrite plan |
+| 🔧 [claude-security](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security) | Agent team that maps your code, hunts for exploitable flaws, and challenges each finding |
+| 🔧 [session-report](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report) | Explorable HTML report of Claude Code session usage from local transcripts: tokens, cache efficiency, subagents, skills |
+| 🔧 [mcp-tunnels](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/mcp-tunnels) | Connect Claude to a private MCP server through an Anthropic MCP tunnel |
 
 ### Plugin Marketplaces & Directories
 
@@ -521,16 +525,14 @@ Earlier in 2026:
 
 | Platform | Description |
 |----------|-------------|
-| 🔧 [claudecodeplugins.dev](https://claudecodeplugins.dev/) | Categorized plugin directory with beginner guides and tutorials |
 | 🔧 [claudecodecommands.directory](https://claudecodecommands.directory/) | Submit and discover commands, agents, and plugins |
-| 🔧 [claudecodemarketplace.com](https://claudecodemarketplace.com/) | Browse hundreds of plugins; auto-synced from community submissions |
 
 ### Community Plugin Collections
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 🔧 [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | 10k+ | Official Claude Code compound engineering plugin for large-scale workflows |
-| 🔧 [jeremylongshore/claude-code-plugins-plus-skills](https://github.com/jeremylongshore/claude-code-plugins-plus-skills) | 1.6k+ | 340 plugins + 1,367 agent skills; includes CCPI package manager |
+| 🔧 [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) | 2.9k+ | 340 plugins + 1,367 agent skills; includes CCPI package manager |
 | 🔧 [obra/superpowers-marketplace](https://github.com/obra/superpowers-marketplace) | 654 | Curated Claude Code plugin marketplace (superpowers framework) |
 | 🔧 [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) | 462 | Agent skills and plugins for HashiCorp products (Terraform, Vault, Consul) |
 | 🔧 [Piebald-AI/claude-code-lsps](https://github.com/Piebald-AI/claude-code-lsps) | 305 | Plugin marketplace focused on LSP server integrations |
@@ -561,8 +563,8 @@ Earlier in 2026:
 | 🔧 [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 79 | Claude Code plugin to audit sites, check links, group keywords, plan content, and make structured data |
 | 🔧 [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | 4.5k+ | Real-time HUD showing context usage %, active tools, running agents, and todo progress |
 | 🔧 [YishenTu/claudian](https://github.com/YishenTu/claudian) | 3.8k+ | Obsidian plugin that embeds Claude Code as an AI collaborator inside your vault |
-| 🔧 [zhukunpenglinyutong/idea-claude-code-gui](https://github.com/zhukunpenglinyutong/idea-claude-code-gui) | 1.8k+ | JetBrains / IntelliJ IDEA GUI Plugin for Claude Code |
-| 🔧 [gmickel/gmickel-claude-marketplace](https://github.com/gmickel/gmickel-claude-marketplace) | 545 | Flow-Next plan-first workflows, Ralph autonomous overnight mode, multi-model review gates |
+| 🔧 [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | 7.8k+ | JetBrains / IntelliJ IDEA GUI Plugin for Claude Code |
+| 🔧 [gmickel/flow-next](https://github.com/gmickel/flow-next) | 737 | Flow-Next plan-first workflows, Ralph autonomous overnight mode, multi-model review gates |
 | 🔧 [closedloop-ai/claude-plugins](https://github.com/closedloop-ai/claude-plugins) | 75 | Plan-first software delivery plugins for multi-agent workflows |
 | 🔧 [iamumeransari/claude-show-your-work](https://github.com/iamumeransari/claude-show-your-work) | 311 | Claude Code plugin to see, review and iterate on your agent's work without leaving the terminal: show images, play videos, and run visual QA with Playwright… |
 | 🔧 [yeswehack/claude-kit](https://github.com/yeswehack/claude-kit) | 375 | Claude Code plugin for writing triager-grade bug bounty reports |
@@ -630,7 +632,6 @@ Earlier in 2026:
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 🔧 [wshobson/agents](https://github.com/wshobson/agents) | 31k+ | Intelligent automation and multi-agent orchestration |
-| 🔧 [ruvnet/claude-flow](https://github.com/ruvnet/claude-flow) | 21k+ | Agent orchestration platform with swarm intelligence |
 | 📚 [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 14k+ | 100+ specialized Claude Code subagents |
 | 🔧 [a5c-ai/babysitter](https://github.com/a5c-ai/babysitter) | 445 | Deterministic, hallucination-free self-orchestration for complex tasks |
 
@@ -650,7 +651,6 @@ Earlier in 2026:
 - 📗 [Claude Code Swarms - Addy Osmani](https://addyosmani.com/blog/claude-code-agent-teams/) — evolution of agentic coding workflows
 - 📗 [How to Set Up and Use Claude Code Agent Teams (And Actually Get Great Results) - Dára Sobaloju](https://darasoba.medium.com/how-to-set-up-and-use-claude-code-agent-teams-and-actually-get-great-results-9a34f8648f6d)
 - 📗 [From Tasks to Swarms: Agent Teams in Claude Code - alexop.dev](https://alexop.dev/posts/from-tasks-to-swarms-agent-teams-in-claude-code/)
-- 📗 [Agent Teams vs Subagents: When Teams Beat Solo Agents - Charles Jones](https://charlesjones.dev/blog/claude-code-agent-teams-vs-subagents-parallel-development)
 - 📗 [Claude Code Agent Teams: Multi-Session Orchestration - ClaudeFast](https://claudefa.st/blog/guide/agents/agent-teams)
 - 📗 [Agent Teams with Claude Code and Claude Agent SDK - Isaac Kargar](https://kargarisaac.medium.com/agent-teams-with-claude-code-and-claude-agent-sdk-e7de4e0cb03e)
 - 📗 [Configure Claude Code to Power Your Agent Team - David Haberlah](https://medium.com/@haberlah/configure-claude-code-to-power-your-agent-team-90c8d3bca392)
@@ -680,7 +680,6 @@ Earlier in 2026:
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 🔧 [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 9.8k+ | Teams-first multi-agent orchestration for Claude Code |
-| 🔧 [sethdford/shipwright](https://github.com/sethdford/shipwright) | 12 | Orchestrate fully autonomous agent teams with delivery pipelines and DORA metrics |
 
 ### 🌳 Git Worktrees
 
@@ -725,7 +724,6 @@ Earlier in 2026:
 
 | Tool | Description |
 |------|-------------|
-| 🔧 [wraith.im](https://wraith.im) | Select a Linear issue → creates isolated git worktree → runs Claude Code → pushes branch → opens PR → updates Linear automatically |
 | 🔧 [DevSwarm](https://devswarm.ai/) | Multi-workspace command center for parallel AI coding — each workspace is an isolated worktree with VS Code IDE, terminals, diffs, and git controls |
 
 #### Community Discussions
@@ -783,7 +781,6 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
-| 🔧 [sequoia-hope/claude-remote](https://github.com/sequoia-hope/claude-remote) | 3 | Run Claude in Docker and serve terminal over a web interface |
 | 🔧 [Onepilot](https://onepilotapp.com) | — | iOS and iPadOS SSH client for running Claude Code, Codex CLI, and other terminal coding agents on a remote machine |
 | 🔧 [techjarves/Mobile-Harness](https://github.com/techjarves/Mobile-Harness) | 932 | Claude Code on Android:  AI-powered mobile coding IDE for Android — chat with a coding agent, run Linux commands, edit files, review diffs, and preview web apps… |
 | 🔧 [AkaraChen/cc-remote](https://github.com/AkaraChen/cc-remote) | 392 | Claude Code with the model on a remote host and the tools on your machine |
@@ -806,7 +803,6 @@ Earlier in 2026:
 
 ### Tutorials & Guides
 
-- 📗 [Claude for Chrome: Complete Guide - ALMCorp](https://almcorp.com/blog/claude-for-chrome-complete-guide/) — features, pricing, security risks, setup, and real-world use cases (updated 2026)
 - 📗 [Claude for Chrome: AI-Powered Browser Assistance and Automation - DataCamp](https://www.datacamp.com/tutorial/claude-for-chrome-ai-powered-browser-assistance-automation) — hands-on tutorial with practical examples
 - 📗 [A Hands-On Guide to Claude in Chrome - Graymatter](https://graymatter.jamesgray.ai/p/claude-in-chrome) — setup and usage across Chrome extension, Claude Desktop, and Claude Code
 - 📗 [Claude Code Chrome Extension: The Complete Guide to Browser-Native AI Automation - ContextStudios](https://www.contextstudios.ai/blog/claude-code-chrome-extension-the-complete-guide-to-browser-native-ai-automation)
@@ -902,7 +898,6 @@ Earlier in 2026:
 | Repository/Tool | Stars | Description |
 |-----------------|-------|-------------|
 | 🔧 [runCLAUDErun](https://runclauderun.com/) | — | Native macOS GUI scheduler for Claude Code |
-| 🔧 [NickCirv/claude-webhook](https://github.com/NickCirv/claude-webhook) | — | Event-driven triggers from Slack, GitHub, n8n, and Zapier |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
 
@@ -921,7 +916,6 @@ Earlier in 2026:
 - 📗 [Headless Mode and CI/CD Tutorial - SFEIR Institute](https://institute.sfeir.com/en/claude-code/claude-code-headless-mode-and-ci-cd/tutorial/)
 - 📗 [Headless Mode Cheatsheet - SFEIR Institute](https://institute.sfeir.com/en/claude-code/claude-code-headless-mode-and-ci-cd/cheatsheet/)
 - 📗 [Headless Mode: Unleash AI in Your CI/CD Pipeline - dev.to](https://dev.to/rajeshroyal/headless-mode-unleash-ai-in-your-cicd-pipeline-1imm)
-- 📗 [Headless Mode Automation - ClaudeCode101](https://www.claudecode101.com/en/tutorial/advanced/headless-mode)
 - 📗 [Claude Code Headless - Adriano Melo](https://adrianomelo.com/posts/claude-code-headless.html)
 - 📗 [GitHub Actions Integration - Developer Toolkit](https://developertoolkit.ai/en/claude-code/advanced-techniques/github-actions/)
 - 📗 [How to Secure Claude Code in GitHub Actions - StepSecurity](https://www.stepsecurity.io/blog/anthropics-claude-code-action-security-how-to-secure-claude-code-in-github-actions-with-harden-runner)
@@ -933,7 +927,6 @@ Earlier in 2026:
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 🔧 [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | 6.3k+ | Official GitHub Action for Claude Code |
-| 🔧 [kylewanginchina/gitlab-claude-webhook](https://github.com/kylewanginchina/gitlab-claude-webhook) | 25 | GitLab webhook service for Claude Code CLI |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
 
@@ -1031,7 +1024,6 @@ Earlier in 2026:
 - 📗 [How to Create Agents with Claude Agent SDK - Bind AI](https://blog.getbind.co/how-to-create-agents-with-claude-agents-sdk/)
 - 📗 [A Comprehensive Guide to the Claude Code SDK - Apidog](https://apidog.com/blog/a-comprehensive-guide-to-the-claude-code-sdk/)
 - 📗 [Build and Publish a Claude Agent SDK App - Replit Docs](https://docs.replit.com/tutorials/claude-agent-sdk)
-- 📚 [Anthropic Claude Agent SDK - Agent Factory (Panaversity)](https://agentfactory.panaversity.org/docs/Building-Custom-Agents/anthropic-agents-kit-development)
 
 ### Deep Dives & Best Practices
 
@@ -1082,18 +1074,16 @@ Earlier in 2026:
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 🔧 [severity1/claude-agent-sdk-go](https://github.com/severity1/claude-agent-sdk-go) | 107 | Unofficial Go SDK for Claude Agent CLI integration |
-| 🔧 [ya-luotao/claude-agent-sdk-ruby](https://github.com/ya-luotao/claude-agent-sdk-ruby) | 32 | Unofficial Ruby SDK for Claude Agent |
+| 🔧 [rubycatco/claude-agent-sdk-ruby](https://github.com/rubycatco/claude-agent-sdk-ruby) | 51 | Unofficial Ruby SDK for Claude Agent |
 
 #### Applications Built with Agent SDK
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
-| 🔧 [browserbase/agent-browse](https://github.com/browserbase/agent-browse) | 454 | Claude Agent SDK with web browsing tool |
+| 🔧 [browserbase/skills](https://github.com/browserbase/skills) | 3.7k+ | Claude Agent SDK with web browsing tool |
 | 🔧 [ericshang98/Perfect-Web-Clone](https://github.com/ericshang98/Perfect-Web-Clone) | 302 | Multi-agent pixel-perfect web cloning with 40+ tools |
 | 🔧 [ruvnet/agentic-flow](https://github.com/ruvnet/agentic-flow) | 538 | Switch between AI models in Claude Code/Agent SDK |
-| 🔧 [ErlichLiu/Proma](https://github.com/ErlichLiu/Proma) | 297 | Open-source Agent SDK application with universal Agent capabilities |
 | 🔧 [bobmatnyc/claude-mpm](https://github.com/bobmatnyc/claude-mpm) | 84 | Claude Multi-Agent Project Manager with subprocess orchestration |
-| 🔧 [kcenon/claude_code_agent](https://github.com/kcenon/claude_code_agent) | 30 | Agent-Driven Software Development Lifecycle (AD-SDLC) |
 
 ### Community Discussions
 
@@ -1270,9 +1260,8 @@ Earlier in 2026:
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 🔧 [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 35k+ | Plugin that captures sessions and injects relevant context — SQLite + ChromaDB hybrid, 6 lifecycle hooks, web viewer UI, MCP search tools, Endless Mode |
-| 🔧 [steveyegge/beads](https://github.com/steveyegge/beads) | 19k+ | A memory upgrade for your coding agent |
+| 🔧 [gastownhall/beads](https://github.com/gastownhall/beads) | 29k+ | A memory upgrade for your coding agent |
 | 🔧 [supermemoryai/claude-supermemory](https://github.com/supermemoryai/claude-supermemory) | 2.3k+ | Enable Claude Code to learn in real-time, update its knowledge, and grow with you — injects User Profile at session start, supports Team Memory |
-| 🔧 [TerminallyLazy/Tree-Ring-Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory) | 5 | Local-first memory lifecycle framework for AI agents and coding assistants, with SQLite/FTS recall, audit, redaction, deletion, and portable SKILL.md guidance |
 | 🔧 [mkreyman/mcp-memory-keeper](https://github.com/mkreyman/mcp-memory-keeper) | — | MCP server for persistent context management — never lose context during compaction again |
 | 🔧 [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 1.4k+ | Search every past Claude Code session — and Codex, Cursor and 41 more — from inside Claude Code via MCP and a SessionStart hook; local index, one Go binary, no LLM |
 | 🔧 [nameforjt-afk/session-knowledge](https://github.com/nameforjt-afk/session-knowledge) | 307 | Turn your Claude Code session history into a searchable local knowledge base — 13 MCP tools, pure stdlib, nothing leaves your machine |
@@ -1326,9 +1315,9 @@ Earlier in 2026:
 |------------|-------|-------------|
 | 🔧 [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | 21k+ | Configuration framework with specialized commands & cognitive personas |
 | 🔧 [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 23k+ | CLI tool for configuring and monitoring Claude Code |
-| 🔧 [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 77k+ | Agent harness — skills, instincts, memory, security, and research-first development |
+| 🔧 [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316k+ | Agent harness — skills, instincts, memory, security, and research-first development |
 | 🔧 [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | 10k+ | Official Claude Code compound engineering plugin |
-| 🔧 [maxritter/claude-codepro](https://github.com/maxritter/claude-codepro) | 1.5k+ | Professional dev environment with spec-driven workflow, TDD, LSP |
+| 🔧 [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) | 2.1k+ | Professional dev environment with spec-driven workflow, TDD, LSP |
 | 🔧 [nyatinte/ccexp](https://github.com/nyatinte/ccexp) | 252 | Interactive terminal for discovering, previewing, and managing config files |
 | 🔧 [smixs/awesome-claude-output-styles](https://github.com/smixs/awesome-claude-output-styles) | 148 | Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies |
 
@@ -1336,7 +1325,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
-| 🔧 [ryoppippi/ccusage](https://github.com/ryoppippi/ccusage) | 12k+ | CLI tool for analyzing Claude Code usage from local JSONL files |
+| 🔧 [ccusage/ccusage](https://github.com/ccusage/ccusage) | 19k+ | CLI tool for analyzing Claude Code usage from local JSONL files |
 | 🔧 [Necmttn/ax](https://github.com/Necmttn/ax) | 31 | Local-first telemetry and memory graph for Claude Code, Codex, Pi, OpenCode, and Cursor sessions with recall, costs, skill/hook usage, dispatches, workflow extraction, dashboard, and MCP access |
 | 🔧 [alexeyw/lot-map](https://github.com/alexeyw/lot-map) | 752 | A live map beside the chat that shows what Claude Code is doing: tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 7 languages. |
 | 🔧 [karanb192/cache-tax](https://github.com/karanb192/cache-tax) | 395 | Keep Claude Code’s prompt cache warm during breaks and show the estimated cost before a cold send. |
@@ -1357,7 +1346,6 @@ Earlier in 2026:
 |------------|-------|-------------|
 | 🔧 [fynnfluegge/agtx](https://github.com/fynnfluegge/agtx) | 455 | Autonomous multi-session spec-driven AI coding orchestration in the terminal |
 | 🔧 [therealarthur/myrlin-workbook](https://github.com/therealarthur/myrlin-workbook) | 262 | Workspace manager with embedded terminals and drag-and-drop organization |
-| 🔧 [Dimon94/cc-devflow](https://github.com/Dimon94/cc-devflow) | 97 | One-command requirement development flow with sub-agents and quality gates |
 
 ### Other Tools
 
@@ -1406,7 +1394,6 @@ Earlier in 2026:
 ### Free API Credits & Cloud Trials
 
 - 📗 [Free Claude Code Setup: Use Claude Code Without a Subscription](https://medium.com/@aainabatool.ai/free-claude-code-setup-use-claude-code-without-a-subscription-9a7db3efce16) — Step-by-step setup with free API credits, Vertex AI, and Bedrock
-- 📗 [How to Access Claude for Free in 2026](https://salesso.com/blog/how-to-access-claude-projects-final/) — Overview of all free access methods
 - 📗 [Claude Free vs Pro vs Max 2026: Which Plan Is Worth It?](https://freeacademy.ai/blog/claude-free-vs-pro-vs-max-comparison-2026) — Detailed plan comparison to help decide if free tier is enough
 
 ### Proxy Tools (Use Claude Code with Free/Alternative Backends)
@@ -1433,7 +1420,7 @@ Earlier in 2026:
 |------------|-------|-------------|
 | 🔧 [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | 17k+ | All-in-one agentic engineering platform |
 | 🔧 [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 23k+ | Get 10X more out of Claude Code, Codex or any coding agent |
-| 🔧 [code-yeongyu/oh-my-opencode](https://github.com/code-yeongyu/oh-my-opencode) | 40k+ | Batteries-included agent harness |
+| 🔧 [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71k+ | Batteries-included agent harness |
 | 🔧 [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) | 9.8k+ | Get AI agents to solve hard problems in complex codebases |
 | 🔧 [mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt) | 7.2k+ | Convert codebase into a single LLM prompt |
 
@@ -1470,17 +1457,16 @@ Earlier in 2026:
 
 **Community Accounts & Creators:**
 
-- 💡 [@ArcticColdBlood](https://x.com/ArcticColdBlood) — Boris Cherny, creator of Claude Code
+- 💡 [@bcherny](https://x.com/bcherny) — Boris Cherny, creator of Claude Code
 - 💡 [@InventorBlack](https://x.com/InventorBlack) — ClaudeLog creator, Claude Developer Ambassador, r/ClaudeAI mod
 
 ### LinkedIn
 
 - 💡 [Anthropic](https://www.linkedin.com/company/anthropicresearch/) — 2M+ followers, official company page
-- 💡 [Claude](https://www.linkedin.com/company/claude-ai/) — 160K+ followers, official product page
 
 ### Forums & Community Hubs
 
-- 💡 [Anthropic Community Forum](https://community.anthropic.com/) — Official Discourse-based forum for Claude and Anthropic discussions
+- 💡 [Claude Community](https://claude.com/community) — Official community hub with events, the Claude Discord, and Reddit
 - 💡 [ClaudeLog](https://claudelog.com/) — No.1 Claude Code community resource — docs, guides, tutorials, and best practices by InventorBlack
 - 💡 [ClaudeWorld](https://claude-world.com/) — Community platform with Director Mode framework, articles, and Discord community
 - 💡 [Claude Code Documentation](https://claudecodedocs.com/docs) — Complete community-maintained documentation
@@ -1505,14 +1491,14 @@ Earlier in 2026:
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 📚 [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 28k+ | Curated list of commands, files, and workflows |
-| 📚 [JSONbored/claudepro-directory](https://github.com/JSONbored/claudepro-directory) | 194 | Searchable collection of pre-built configs, MCP servers, and custom rules |
+| 📚 [JSONbored/awesome-claude](https://github.com/JSONbored/awesome-claude) | 308 | Searchable collection of pre-built configs, MCP servers, and custom rules |
 
 ### Learning & Reference
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 📚 [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 28k+ | How to build a true AI agent like Claude Code |
-| 📚 [wesammustafa/Claude-Code-Everything-You-Need-to-Know](https://github.com/wesammustafa/Claude-Code-Everything-You-Need-to-Know) | 1.2k+ | All-in-one guide to mastering Claude Code |
+| 📚 [wesammustafa/Claude-Code-Quest](https://github.com/wesammustafa/Claude-Code-Quest) | 3.7k+ | All-in-one guide to mastering Claude Code |
 | 📚 [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 131k+ | System prompts from Claude Code, Cursor, Devin & more |
 
 ### Infrastructure Examples

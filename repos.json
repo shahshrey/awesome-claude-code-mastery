@@ -1,0 +1,1570 @@
+{
+"shahshrey/awesome-claude-code-mastery": {
+"s": 200,
+"full": "shahshrey/awesome-claude-code-mastery",
+"stars": 56,
+"arch": false,
+"pushed": "2026-12-05T10:19:50Z",
+"disabled": false
+},
+"anthropics/claude-code": {
+"s": 200,
+"full": "anthropics/claude-code",
+"stars": 158166,
+"arch": false,
+"pushed": "2026-12-05T08:17:36Z",
+"disabled": false
+},
+"anthropics/claude-plugins-official": {
+"s": 200,
+"full": "anthropics/claude-plugins-official",
+"stars": 49182,
+"arch": false,
+"pushed": "2026-12-05T07:29:06Z",
+"disabled": false
+},
+"anthropics/claude-code-security-review": {
+"s": 200,
+"full": "anthropics/claude-code-security-review",
+"stars": 7271,
+"arch": false,
+"pushed": "2026-02-11T18:01:23Z",
+"disabled": false
+},
+"anthropics/claude-code-action": {
+"s": 200,
+"full": "anthropics/claude-code-action",
+"stars": 10207,
+"arch": false,
+"pushed": "2026-12-05T00:00:54Z",
+"disabled": false
+},
+"anthropics/knowledge-work-plugins": {
+"s": 200,
+"full": "anthropics/knowledge-work-plugins",
+"stars": 37617,
+"arch": false,
+"pushed": "2026-12-05T00:13:24Z",
+"disabled": false
+},
+"anthropics/financial-services": {
+"s": 200,
+"full": "anthropics/financial-services",
+"stars": 41688,
+"arch": false,
+"pushed": "2026-11-30T17:11:37Z",
+"disabled": false
+},
+"anthropics/life-sciences": {
+"s": 200,
+"full": "anthropics/life-sciences",
+"stars": 673,
+"arch": false,
+"pushed": "2026-11-20T22:16:50Z",
+"disabled": false
+},
+"anthropics/claude-cookbooks": {
+"s": 200,
+"full": "anthropics/claude-cookbooks",
+"stars": 55679,
+"arch": false,
+"pushed": "2026-11-20T22:16:45Z",
+"disabled": false
+},
+"anthropics/prompt-eng-interactive-tutorial": {
+"s": 200,
+"full": "anthropics/prompt-eng-interactive-tutorial",
+"stars": 40231,
+"arch": false,
+"pushed": "2026-08-28T05:31:39Z",
+"disabled": false
+},
+"anthropics/claude-quickstarts": {
+"s": 200,
+"full": "anthropics/claude-quickstarts",
+"stars": 22081,
+"arch": false,
+"pushed": "2026-11-06T19:37:57Z",
+"disabled": false
+},
+"anthropics/sandbox-runtime": {
+"s": 200,
+"full": "anthropics/sandbox-runtime",
+"stars": 7411,
+"arch": false,
+"pushed": "2026-12-02T07:33:25Z",
+"disabled": false
+},
+"anthropics/original_performance_takehome": {
+"s": 200,
+"full": "anthropics/original_performance_takehome",
+"stars": 4231,
+"arch": false,
+"pushed": "2026-01-22T01:11:08Z",
+"disabled": false
+},
+"shanraisshan/claude-code-best-practice": {
+"s": 200,
+"full": "shanraisshan/claude-code-best-practice",
+"stars": 69668,
+"arch": false,
+"pushed": "2026-12-05T06:33:30Z",
+"disabled": false
+},
+"zebbern/claude-code-guide": {
+"s": 200,
+"full": "zebbern/claude-code-guide",
+"stars": 4736,
+"arch": false,
+"pushed": "2026-12-05T00:36:27Z",
+"disabled": false
+},
+"itsdecodingai/building-a-coding-agent-from-scratch-course": {
+"s": 200,
+"full": "itsdecodingai/building-a-coding-agent-from-scratch-course",
+"stars": 1339,
+"arch": false,
+"pushed": "2026-10-24T08:43:07Z",
+"disabled": false
+},
+"justxor/claude-code-pro-course": {
+"s": 200,
+"full": "justxor/claude-code-pro-course",
+"stars": 361,
+"arch": false,
+"pushed": "2026-10-01T12:10:20Z",
+"disabled": false
+},
+"ai-hero-dev/ai-coding-crash-course": {
+"s": 200,
+"full": "ai-hero-dev/ai-coding-crash-course",
+"stars": 260,
+"arch": false,
+"pushed": "2026-12-04T08:49:30Z",
+"disabled": false
+},
+"anthropics/skills": {
+"s": 200,
+"full": "anthropics/skills",
+"stars": 204540,
+"arch": false,
+"pushed": "2026-12-04T17:29:03Z",
+"disabled": false
+},
+"agentskills/agentskills": {
+"s": 200,
+"full": "agentskills/agentskills",
+"stars": 27885,
+"arch": false,
+"pushed": "2026-11-04T19:47:27Z",
+"disabled": false
+},
+"vercel-labs/skills": {
+"s": 200,
+"full": "vercel-labs/skills",
+"stars": 42417,
+"arch": false,
+"pushed": "2026-12-04T04:58:31Z",
+"disabled": false
+},
+"VoltAgent/awesome-agent-skills": {
+"s": 200,
+"full": "VoltAgent/awesome-agent-skills",
+"stars": 37805,
+"arch": false,
+"pushed": "2026-11-29T12:06:43Z",
+"disabled": false
+},
+"BehiSecc/awesome-claude-skills": {
+"s": 200,
+"full": "BehiSecc/awesome-claude-skills",
+"stars": 10527,
+"arch": false,
+"pushed": "2026-11-02T12:16:33Z",
+"disabled": false
+},
+"heilcheng/awesome-agent-skills": {
+"s": 200,
+"full": "heilcheng/awesome-agent-skills",
+"stars": 6468,
+"arch": false,
+"pushed": "2026-11-30T01:17:59Z",
+"disabled": false
+},
+"obra/superpowers": {
+"s": 200,
+"full": "obra/superpowers",
+"stars": 333032,
+"arch": false,
+"pushed": "2026-11-28T05:13:56Z",
+"disabled": false
+},
+"trailofbits/skills": {
+"s": 200,
+"full": "trailofbits/skills",
+"stars": 8656,
+"arch": false,
+"pushed": "2026-12-02T16:36:49Z",
+"disabled": false
+},
+"Jeffallan/claude-skills": {
+"s": 200,
+"full": "Jeffallan/claude-skills",
+"stars": 12610,
+"arch": false,
+"pushed": "2026-12-04T15:50:02Z",
+"disabled": false
+},
+"jezweb/claude-skills": {
+"s": 200,
+"full": "jezweb/claude-skills",
+"stars": 1135,
+"arch": false,
+"pushed": "2026-10-09T11:36:46Z",
+"disabled": false
+},
+"nextlevelbuilder/ui-ux-pro-max-skill": {
+"s": 200,
+"full": "nextlevelbuilder/ui-ux-pro-max-skill",
+"stars": 158966,
+"arch": false,
+"pushed": "2026-12-05T01:04:31Z",
+"disabled": false
+},
+"yusufkaraaslan/Skill_Seekers": {
+"s": 200,
+"full": "yusufkaraaslan/Skill_Seekers",
+"stars": 15410,
+"arch": false,
+"pushed": "2026-11-27T11:31:40Z",
+"disabled": false
+},
+"K-Dense-AI/scientific-agent-skills": {
+"s": 200,
+"full": "K-Dense-AI/scientific-agent-skills",
+"stars": 59613,
+"arch": false,
+"pushed": "2026-11-30T09:18:39Z",
+"disabled": false
+},
+"OthmanAdi/planning-with-files": {
+"s": 200,
+"full": "OthmanAdi/planning-with-files",
+"stars": 28366,
+"arch": false,
+"pushed": "2026-12-04T17:56:51Z",
+"disabled": false
+},
+"SawyerHood/dev-browser": {
+"s": 200,
+"full": "SawyerHood/dev-browser",
+"stars": 6765,
+"arch": false,
+"pushed": "2026-11-03T21:31:14Z",
+"disabled": false
+},
+"czlonkowski/n8n-skills": {
+"s": 200,
+"full": "czlonkowski/n8n-skills",
+"stars": 6761,
+"arch": false,
+"pushed": "2026-11-18T12:38:18Z",
+"disabled": false
+},
+"CharlesWiltgen/Axiom": {
+"s": 200,
+"full": "CharlesWiltgen/Axiom",
+"stars": 1279,
+"arch": false,
+"pushed": "2026-12-05T06:41:40Z",
+"disabled": false
+},
+"solana-foundation/solana-dev-skill": {
+"s": 200,
+"full": "solana-foundation/solana-dev-skill",
+"stars": 600,
+"arch": false,
+"pushed": "2026-12-03T21:48:20Z",
+"disabled": false
+},
+"Aaronontheweb/dotnet-skills": {
+"s": 200,
+"full": "Aaronontheweb/dotnet-skills",
+"stars": 1284,
+"arch": false,
+"pushed": "2026-12-03T20:56:38Z",
+"disabled": false
+},
+"coreyhaines31/marketingskills": {
+"s": 200,
+"full": "coreyhaines31/marketingskills",
+"stars": 64453,
+"arch": false,
+"pushed": "2026-12-05T00:35:07Z",
+"disabled": false
+},
+"nowork-studio/notfair-plugin": {
+"s": 200,
+"full": "nowork-studio/notfair-plugin",
+"stars": 4369,
+"arch": false,
+"pushed": "2026-12-01T18:31:56Z",
+"disabled": false
+},
+"EpicGames/unreal-engine-skills-for-claude-code-plugin": {
+"s": 200,
+"full": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
+"stars": 2087,
+"arch": false,
+"pushed": "2026-10-27T21:36:42Z",
+"disabled": false
+},
+"Imbad0202/academic-research-skills": {
+"s": 200,
+"full": "Imbad0202/academic-research-skills",
+"stars": 59691,
+"arch": false,
+"pushed": "2026-12-02T15:59:03Z",
+"disabled": false
+},
+"danyuchn/asd-ste100-skill": {
+"s": 200,
+"full": "danyuchn/asd-ste100-skill",
+"stars": 7157,
+"arch": false,
+"pushed": "2026-12-04T03:25:16Z",
+"disabled": false
+},
+"s0xDk/refactoring-ui-skill": {
+"s": 200,
+"full": "s0xDk/refactoring-ui-skill",
+"stars": 717,
+"arch": false,
+"pushed": "2026-08-26T22:47:17Z",
+"disabled": false
+},
+"EricJujianZou/rederive": {
+"s": 200,
+"full": "EricJujianZou/rederive",
+"stars": 2245,
+"arch": false,
+"pushed": "2026-11-19T16:36:37Z",
+"disabled": false
+},
+"Socialpranker/deepdive": {
+"s": 200,
+"full": "Socialpranker/deepdive",
+"stars": 252,
+"arch": false,
+"pushed": "2026-12-03T05:14:13Z",
+"disabled": false
+},
+"secondsky/claude-skills": {
+"s": 200,
+"full": "secondsky/claude-skills",
+"stars": 257,
+"arch": false,
+"pushed": "2026-11-30T09:53:56Z",
+"disabled": false
+},
+"iart-ai/motion-skills": {
+"s": 200,
+"full": "iart-ai/motion-skills",
+"stars": 2660,
+"arch": false,
+"pushed": "2026-11-18T06:14:33Z",
+"disabled": false
+},
+"composio-community/awesome-claude-plugins": {
+"s": 200,
+"full": "composio-community/awesome-claude-plugins",
+"stars": 2013,
+"arch": false,
+"pushed": "2026-11-05T04:02:31Z",
+"disabled": false
+},
+"quemsah/awesome-claude-plugins": {
+"s": 200,
+"full": "quemsah/awesome-claude-plugins",
+"stars": 1739,
+"arch": false,
+"pushed": "2026-12-05T06:44:22Z",
+"disabled": false
+},
+"Chat2AnyLLM/awesome-claude-plugins": {
+"s": 200,
+"full": "Chat2AnyLLM/awesome-claude-plugins",
+"stars": 119,
+"arch": false,
+"pushed": "2026-11-09T01:34:04Z",
+"disabled": false
+},
+"anthropics/claude-plugins-community": {
+"s": 200,
+"full": "anthropics/claude-plugins-community",
+"stars": 4982,
+"arch": false,
+"pushed": "2026-12-03T17:22:26Z",
+"disabled": false
+},
+"anthropics/launch-your-agent": {
+"s": 200,
+"full": "anthropics/launch-your-agent",
+"stars": 1616,
+"arch": false,
+"pushed": "2026-09-23T07:36:41Z",
+"disabled": false
+},
+"klingai-tech/claude-plugin": {
+"s": 200,
+"full": "klingai-tech/claude-plugin",
+"stars": 8,
+"arch": false,
+"pushed": "2026-12-04T06:31:51Z",
+"disabled": false
+},
+"EveryInc/compound-engineering-plugin": {
+"s": 200,
+"full": "EveryInc/compound-engineering-plugin",
+"stars": 26340,
+"arch": false,
+"pushed": "2026-12-05T08:58:24Z",
+"disabled": false
+},
+"jeremylongshore/tons-of-skills-marketplace": {
+"s": 200,
+"full": "jeremylongshore/tons-of-skills-marketplace",
+"stars": 2973,
+"arch": false,
+"pushed": "2026-12-02T02:27:59Z",
+"disabled": false
+},
+"obra/superpowers-marketplace": {
+"s": 200,
+"full": "obra/superpowers-marketplace",
+"stars": 1347,
+"arch": false,
+"pushed": "2026-11-22T21:06:52Z",
+"disabled": false
+},
+"hashicorp/agent-skills": {
+"s": 200,
+"full": "hashicorp/agent-skills",
+"stars": 948,
+"arch": false,
+"pushed": "2026-11-04T01:26:37Z",
+"disabled": false
+},
+"Piebald-AI/claude-code-lsps": {
+"s": 200,
+"full": "Piebald-AI/claude-code-lsps",
+"stars": 520,
+"arch": false,
+"pushed": "2026-12-01T16:48:50Z",
+"disabled": false
+},
+"karanb192/awesome-claude-code-mods": {
+"s": 200,
+"full": "karanb192/awesome-claude-code-mods",
+"stars": 1125,
+"arch": false,
+"pushed": "2026-12-05T10:05:02Z",
+"disabled": false
+},
+"hamzafer/claude-code-mods": {
+"s": 200,
+"full": "hamzafer/claude-code-mods",
+"stars": 533,
+"arch": false,
+"pushed": "2026-11-25T20:52:00Z",
+"disabled": false
+},
+"HeyCubit/effortless": {
+"s": 200,
+"full": "HeyCubit/effortless",
+"stars": 380,
+"arch": false,
+"pushed": "2026-10-23T14:30:11Z",
+"disabled": false
+},
+"wh000wh000/awesome-claude-mods": {
+"s": 200,
+"full": "wh000wh000/awesome-claude-mods",
+"stars": 428,
+"arch": false,
+"pushed": "2026-10-17T02:10:20Z",
+"disabled": false
+},
+"hellosverre/claude-skins": {
+"s": 200,
+"full": "hellosverre/claude-skins",
+"stars": 356,
+"arch": false,
+"pushed": "2026-11-22T18:26:55Z",
+"disabled": false
+},
+"midudev/better-claude": {
+"s": 200,
+"full": "midudev/better-claude",
+"stars": 308,
+"arch": false,
+"pushed": "2026-11-24T18:14:43Z",
+"disabled": false
+},
+"scasella/claude-flightdeck": {
+"s": 200,
+"full": "scasella/claude-flightdeck",
+"stars": 384,
+"arch": false,
+"pushed": "2026-11-19T00:45:25Z",
+"disabled": false
+},
+"nateherkai/claude-code-mods": {
+"s": 200,
+"full": "nateherkai/claude-code-mods",
+"stars": 187,
+"arch": false,
+"pushed": "2026-10-02T20:43:14Z",
+"disabled": false
+},
+"cablate/ctx-handoff-mod": {
+"s": 200,
+"full": "cablate/ctx-handoff-mod",
+"stars": 136,
+"arch": false,
+"pushed": "2026-11-22T19:38:46Z",
+"disabled": false
+},
+"alexknowshtml/claude-auto-handoff": {
+"s": 200,
+"full": "alexknowshtml/claude-auto-handoff",
+"stars": 133,
+"arch": false,
+"pushed": "2026-12-05T00:12:25Z",
+"disabled": false
+},
+"ray-amjad/claude-code-mods": {
+"s": 200,
+"full": "ray-amjad/claude-code-mods",
+"stars": 133,
+"arch": false,
+"pushed": "2026-12-01T07:49:02Z",
+"disabled": false
+},
+"whyashthakker/awesome-claude-code-mods": {
+"s": 200,
+"full": "whyashthakker/awesome-claude-code-mods",
+"stars": 128,
+"arch": false,
+"pushed": "2026-10-03T10:09:06Z",
+"disabled": false
+},
+"akii-technologies-ltd/akii-seo-ai-search-optimizer": {
+"s": 200,
+"full": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+"stars": 80,
+"arch": false,
+"pushed": "2026-12-03T00:33:17Z",
+"disabled": false
+},
+"jarrodwatts/claude-hud": {
+"s": 200,
+"full": "jarrodwatts/claude-hud",
+"stars": 29343,
+"arch": false,
+"pushed": "2026-12-05T05:23:40Z",
+"disabled": false
+},
+"YishenTu/claudian": {
+"s": 200,
+"full": "YishenTu/claudian",
+"stars": 16181,
+"arch": false,
+"pushed": "2026-12-05T06:36:23Z",
+"disabled": false
+},
+"zhukunpenglinyutong/jetbrains-cc-gui": {
+"s": 200,
+"full": "zhukunpenglinyutong/jetbrains-cc-gui",
+"stars": 7895,
+"arch": false,
+"pushed": "2026-12-05T09:47:32Z",
+"disabled": false
+},
+"gmickel/flow-next": {
+"s": 200,
+"full": "gmickel/flow-next",
+"stars": 737,
+"arch": false,
+"pushed": "2026-12-01T16:48:39Z",
+"disabled": false
+},
+"closedloop-ai/claude-plugins": {
+"s": 200,
+"full": "closedloop-ai/claude-plugins",
+"stars": 123,
+"arch": false,
+"pushed": "2026-12-05T09:08:20Z",
+"disabled": false
+},
+"iamumeransari/claude-show-your-work": {
+"s": 200,
+"full": "iamumeransari/claude-show-your-work",
+"stars": 334,
+"arch": false,
+"pushed": "2026-11-24T09:08:33Z",
+"disabled": false
+},
+"yeswehack/claude-kit": {
+"s": 200,
+"full": "yeswehack/claude-kit",
+"stars": 406,
+"arch": false,
+"pushed": "2026-08-25T13:19:42Z",
+"disabled": false
+},
+"Eigenwise/eigenwise-toolshed": {
+"s": 200,
+"full": "Eigenwise/eigenwise-toolshed",
+"stars": 291,
+"arch": false,
+"pushed": "2026-12-03T08:52:35Z",
+"disabled": false
+},
+"xai-org/grok-build-plugin-cc": {
+"s": 200,
+"full": "xai-org/grok-build-plugin-cc",
+"stars": 306,
+"arch": false,
+"pushed": "2026-11-07T23:43:47Z",
+"disabled": false
+},
+"safety-research/thimble": {
+"s": 200,
+"full": "safety-research/thimble",
+"stars": 125,
+"arch": false,
+"pushed": "2026-11-25T02:40:09Z",
+"disabled": false
+},
+"wshobson/agents": {
+"s": 200,
+"full": "wshobson/agents",
+"stars": 43231,
+"arch": false,
+"pushed": "2026-12-02T15:11:02Z",
+"disabled": false
+},
+"VoltAgent/awesome-claude-code-subagents": {
+"s": 200,
+"full": "VoltAgent/awesome-claude-code-subagents",
+"stars": 26943,
+"arch": false,
+"pushed": "2026-11-02T06:50:02Z",
+"disabled": false
+},
+"a5c-ai/babysitter": {
+"s": 200,
+"full": "a5c-ai/babysitter",
+"stars": 1956,
+"arch": false,
+"pushed": "2026-11-01T17:01:59Z",
+"disabled": false
+},
+"Yeachan-Heo/oh-my-claudecode": {
+"s": 200,
+"full": "Yeachan-Heo/oh-my-claudecode",
+"stars": 41216,
+"arch": false,
+"pushed": "2026-12-05T07:16:09Z",
+"disabled": false
+},
+"automazeio/ccpm": {
+"s": 200,
+"full": "automazeio/ccpm",
+"stars": 8484,
+"arch": false,
+"pushed": "2026-11-04T13:13:23Z",
+"disabled": false
+},
+"frankbria/ralph-claude-code": {
+"s": 200,
+"full": "frankbria/ralph-claude-code",
+"stars": 9744,
+"arch": false,
+"pushed": "2026-12-05T08:30:46Z",
+"disabled": false
+},
+"OrchestratorInc/agent-orchestrator": {
+"s": 200,
+"full": "OrchestratorInc/agent-orchestrator",
+"stars": 15475,
+"arch": false,
+"pushed": "2026-12-05T10:20:06Z",
+"disabled": false
+},
+"razzant/claudexor": {
+"s": 200,
+"full": "razzant/claudexor",
+"stars": 530,
+"arch": false,
+"pushed": "2026-12-05T06:52:32Z",
+"disabled": false
+},
+"smtg-ai/claude-squad": {
+"s": 200,
+"full": "smtg-ai/claude-squad",
+"stars": 8926,
+"arch": false,
+"pushed": "2026-11-13T13:13:11Z",
+"disabled": false
+},
+"sno-ai/sno-station": {
+"s": 200,
+"full": "sno-ai/sno-station",
+"stars": 1028,
+"arch": false,
+"pushed": "2026-12-04T01:37:21Z",
+"disabled": false
+},
+"ruvnet/ruflo": {
+"s": 200,
+"full": "ruvnet/ruflo",
+"stars": 82880,
+"arch": false,
+"pushed": "2026-12-05T07:36:58Z",
+"disabled": false
+},
+"rowboatlabs/rowboat": {
+"s": 200,
+"full": "rowboatlabs/rowboat",
+"stars": 18349,
+"arch": false,
+"pushed": "2026-12-05T09:22:43Z",
+"disabled": false
+},
+"Paradigm-Study/claude-share": {
+"s": 200,
+"full": "Paradigm-Study/claude-share",
+"stars": 1363,
+"arch": false,
+"pushed": "2026-10-30T19:51:51Z",
+"disabled": false
+},
+"Nanako0129/pilotfish": {
+"s": 200,
+"full": "Nanako0129/pilotfish",
+"stars": 721,
+"arch": false,
+"pushed": "2026-11-24T06:17:55Z",
+"disabled": false
+},
+"craftzdog/tmux-claude-hatch": {
+"s": 200,
+"full": "craftzdog/tmux-claude-hatch",
+"stars": 410,
+"arch": false,
+"pushed": "2026-09-28T07:40:12Z",
+"disabled": false
+},
+"matank001/clodfarm": {
+"s": 200,
+"full": "matank001/clodfarm",
+"stars": 225,
+"arch": false,
+"pushed": "2026-10-23T07:45:05Z",
+"disabled": false
+},
+"funador/claude-code-merge-queue": {
+"s": 200,
+"full": "funador/claude-code-merge-queue",
+"stars": 132,
+"arch": false,
+"pushed": "2026-08-24T21:10:47Z",
+"disabled": false
+},
+"cablate/model-relay": {
+"s": 200,
+"full": "cablate/model-relay",
+"stars": 114,
+"arch": false,
+"pushed": "2026-10-24T15:16:37Z",
+"disabled": false
+},
+"techjarves/Mobile-Harness": {
+"s": 200,
+"full": "techjarves/Mobile-Harness",
+"stars": 1055,
+"arch": false,
+"pushed": "2026-11-30T11:12:45Z",
+"disabled": false
+},
+"AkaraChen/cc-remote": {
+"s": 200,
+"full": "AkaraChen/cc-remote",
+"stars": 436,
+"arch": false,
+"pushed": "2026-12-04T10:18:28Z",
+"disabled": false
+},
+"makushingu/harness-maxxing": {
+"s": 200,
+"full": "makushingu/harness-maxxing",
+"stars": 316,
+"arch": false,
+"pushed": "2026-12-05T09:17:58Z",
+"disabled": false
+},
+"gal064/muxflow": {
+"s": 200,
+"full": "gal064/muxflow",
+"stars": 125,
+"arch": false,
+"pushed": "2026-12-05T08:40:34Z",
+"disabled": false
+},
+"AlexGladkov/claude-in-mobile": {
+"s": 200,
+"full": "AlexGladkov/claude-in-mobile",
+"stars": 387,
+"arch": false,
+"pushed": "2026-11-24T11:58:06Z",
+"disabled": false
+},
+"777genius/agent-notifications": {
+"s": 200,
+"full": "777genius/agent-notifications",
+"stars": 843,
+"arch": false,
+"pushed": "2026-12-04T22:38:58Z",
+"disabled": false
+},
+"davepoon/buildwithclaude": {
+"s": 200,
+"full": "davepoon/buildwithclaude",
+"stars": 3833,
+"arch": false,
+"pushed": "2026-12-03T07:38:50Z",
+"disabled": false
+},
+"nizos/tdd-guard": {
+"s": 200,
+"full": "nizos/tdd-guard",
+"stars": 2397,
+"arch": false,
+"pushed": "2026-11-03T19:34:03Z",
+"disabled": false
+},
+"severity1/claude-code-prompt-improver": {
+"s": 200,
+"full": "severity1/claude-code-prompt-improver",
+"stars": 1978,
+"arch": false,
+"pushed": "2026-10-01T04:27:45Z",
+"disabled": false
+},
+"CloudAI-X/claude-workflow-v2": {
+"s": 200,
+"full": "CloudAI-X/claude-workflow-v2",
+"stars": 1422,
+"arch": false,
+"pushed": "2026-10-06T12:14:28Z",
+"disabled": false
+},
+"yifanzz/claude-code-boost": {
+"s": 200,
+"full": "yifanzz/claude-code-boost",
+"stars": 165,
+"arch": false,
+"pushed": "2026-10-26T12:58:44Z",
+"disabled": false
+},
+"karanb192/claude-code-hooks": {
+"s": 200,
+"full": "karanb192/claude-code-hooks",
+"stars": 593,
+"arch": false,
+"pushed": "2026-12-01T18:45:44Z",
+"disabled": false
+},
+"oraios/serena": {
+"s": 200,
+"full": "oraios/serena",
+"stars": 31977,
+"arch": false,
+"pushed": "2026-12-04T10:19:52Z",
+"disabled": false
+},
+"czlonkowski/n8n-mcp": {
+"s": 200,
+"full": "czlonkowski/n8n-mcp",
+"stars": 23344,
+"arch": false,
+"pushed": "2026-12-03T15:37:13Z",
+"disabled": false
+},
+"mcp-use/mcp-use": {
+"s": 200,
+"full": "mcp-use/mcp-use",
+"stars": 11051,
+"arch": false,
+"pushed": "2026-12-04T23:31:07Z",
+"disabled": false
+},
+"BrowserMCP/mcp": {
+"s": 200,
+"full": "BrowserMCP/mcp",
+"stars": 7452,
+"arch": false,
+"pushed": "2026-11-12T16:35:15Z",
+"disabled": false
+},
+"firecrawl/firecrawl-mcp-server": {
+"s": 200,
+"full": "firecrawl/firecrawl-mcp-server",
+"stars": 7994,
+"arch": false,
+"pushed": "2026-12-04T23:35:42Z",
+"disabled": false
+},
+"wonderwhy-er/DesktopCommanderMCP": {
+"s": 200,
+"full": "wonderwhy-er/DesktopCommanderMCP",
+"stars": 10527,
+"arch": false,
+"pushed": "2026-12-04T22:53:28Z",
+"disabled": false
+},
+"CoplayDev/unity-mcp": {
+"s": 200,
+"full": "CoplayDev/unity-mcp",
+"stars": 16446,
+"arch": false,
+"pushed": "2026-11-17T15:17:43Z",
+"disabled": false
+},
+"bytebase/dbhub": {
+"s": 200,
+"full": "bytebase/dbhub",
+"stars": 4069,
+"arch": false,
+"pushed": "2026-12-02T07:32:25Z",
+"disabled": false
+},
+"timescale/pg-aiguide": {
+"s": 200,
+"full": "timescale/pg-aiguide",
+"stars": 1891,
+"arch": false,
+"pushed": "2026-12-04T14:19:52Z",
+"disabled": false
+},
+"qdrant/mcp-server-qdrant": {
+"s": 200,
+"full": "qdrant/mcp-server-qdrant",
+"stars": 1582,
+"arch": false,
+"pushed": "2026-12-04T00:13:00Z",
+"disabled": false
+},
+"doobidoo/mcp-memory-service": {
+"s": 200,
+"full": "doobidoo/mcp-memory-service",
+"stars": 2187,
+"arch": false,
+"pushed": "2026-12-04T16:55:53Z",
+"disabled": false
+},
+"robotmcp/ros-mcp-server": {
+"s": 200,
+"full": "robotmcp/ros-mcp-server",
+"stars": 1552,
+"arch": false,
+"pushed": "2026-12-04T16:31:35Z",
+"disabled": false
+},
+"antvis/mcp-server-chart": {
+"s": 200,
+"full": "antvis/mcp-server-chart",
+"stars": 4428,
+"arch": false,
+"pushed": "2026-08-27T01:50:14Z",
+"disabled": false
+},
+"ateymoori/oh-my-android": {
+"s": 200,
+"full": "ateymoori/oh-my-android",
+"stars": 169,
+"arch": false,
+"pushed": "2026-12-05T07:40:41Z",
+"disabled": false
+},
+"ZhuLinsen/alphasift": {
+"s": 200,
+"full": "ZhuLinsen/alphasift",
+"stars": 674,
+"arch": false,
+"pushed": "2026-12-05T04:11:38Z",
+"disabled": false
+},
+"frankShan001/CutVoke": {
+"s": 200,
+"full": "frankShan001/CutVoke",
+"stars": 62,
+"arch": false,
+"pushed": "2026-12-05T07:51:44Z",
+"disabled": false
+},
+"yzfly/Awesome-MCP-ZH": {
+"s": 200,
+"full": "yzfly/Awesome-MCP-ZH",
+"stars": 7891,
+"arch": false,
+"pushed": "2026-11-14T04:16:03Z",
+"disabled": false
+},
+"xpack-ai/XPack-MCP-Marketplace": {
+"s": 200,
+"full": "xpack-ai/XPack-MCP-Marketplace",
+"stars": 172,
+"arch": false,
+"pushed": "2026-10-26T11:03:28Z",
+"disabled": false
+},
+"contextstream/mcp-server": {
+"s": 200,
+"full": "contextstream/mcp-server",
+"stars": 49,
+"arch": false,
+"pushed": "2026-12-05T10:23:40Z",
+"disabled": false
+},
+"anthropics/claude-agent-sdk-python": {
+"s": 200,
+"full": "anthropics/claude-agent-sdk-python",
+"stars": 8714,
+"arch": false,
+"pushed": "2026-12-05T00:22:57Z",
+"disabled": false
+},
+"anthropics/claude-agent-sdk-typescript": {
+"s": 200,
+"full": "anthropics/claude-agent-sdk-typescript",
+"stars": 1923,
+"arch": false,
+"pushed": "2026-12-04T19:25:15Z",
+"disabled": false
+},
+"anthropics/claude-agent-sdk-demos": {
+"s": 200,
+"full": "anthropics/claude-agent-sdk-demos",
+"stars": 2829,
+"arch": false,
+"pushed": "2026-08-27T16:40:18Z",
+"disabled": false
+},
+"severity1/claude-agent-sdk-go": {
+"s": 200,
+"full": "severity1/claude-agent-sdk-go",
+"stars": 181,
+"arch": false,
+"pushed": "2026-10-05T07:31:59Z",
+"disabled": false
+},
+"rubycatco/claude-agent-sdk-ruby": {
+"s": 200,
+"full": "rubycatco/claude-agent-sdk-ruby",
+"stars": 51,
+"arch": false,
+"pushed": "2026-12-04T14:51:18Z",
+"disabled": false
+},
+"browserbase/skills": {
+"s": 200,
+"full": "browserbase/skills",
+"stars": 3760,
+"arch": false,
+"pushed": "2026-11-17T01:20:31Z",
+"disabled": false
+},
+"ericshang98/Perfect-Web-Clone": {
+"s": 200,
+"full": "ericshang98/Perfect-Web-Clone",
+"stars": 290,
+"arch": false,
+"pushed": "2026-08-22T14:39:08Z",
+"disabled": false
+},
+"ruvnet/agentic-flow": {
+"s": 200,
+"full": "ruvnet/agentic-flow",
+"stars": 849,
+"arch": false,
+"pushed": "2026-11-11T22:15:34Z",
+"disabled": false
+},
+"bobmatnyc/claude-mpm": {
+"s": 200,
+"full": "bobmatnyc/claude-mpm",
+"stars": 161,
+"arch": false,
+"pushed": "2026-08-31T15:36:38Z",
+"disabled": false
+},
+"aws-solutions-library-samples/guidance-for-claude-code-with-amazon-bedrock": {
+"s": 200,
+"full": "aws-solutions-library-samples/guidance-for-claude-code-with-amazon-bedrock",
+"stars": 413,
+"arch": false,
+"pushed": "2026-11-27T22:58:59Z",
+"disabled": false
+},
+"thedotmack/claude-mem": {
+"s": 200,
+"full": "thedotmack/claude-mem",
+"stars": 121805,
+"arch": false,
+"pushed": "2026-12-05T02:00:14Z",
+"disabled": false
+},
+"gastownhall/beads": {
+"s": 200,
+"full": "gastownhall/beads",
+"stars": 29396,
+"arch": false,
+"pushed": "2026-12-04T20:48:23Z",
+"disabled": false
+},
+"supermemoryai/claude-supermemory": {
+"s": 200,
+"full": "supermemoryai/claude-supermemory",
+"stars": 2801,
+"arch": false,
+"pushed": "2026-12-04T17:40:27Z",
+"disabled": false
+},
+"mkreyman/mcp-memory-keeper": {
+"s": 200,
+"full": "mkreyman/mcp-memory-keeper",
+"stars": 136,
+"arch": false,
+"pushed": "2026-09-03T01:45:07Z",
+"disabled": false
+},
+"vshulcz/deja-vu": {
+"s": 200,
+"full": "vshulcz/deja-vu",
+"stars": 1739,
+"arch": false,
+"pushed": "2026-12-05T09:42:35Z",
+"disabled": false
+},
+"nameforjt-afk/session-knowledge": {
+"s": 200,
+"full": "nameforjt-afk/session-knowledge",
+"stars": 240,
+"arch": false,
+"pushed": "2026-10-23T15:47:11Z",
+"disabled": false
+},
+"Avijit07x/claude-db": {
+"s": 200,
+"full": "Avijit07x/claude-db",
+"stars": 237,
+"arch": false,
+"pushed": "2026-11-28T10:41:29Z",
+"disabled": false
+},
+"anshulforyou/grandma": {
+"s": 200,
+"full": "anshulforyou/grandma",
+"stars": 118,
+"arch": false,
+"pushed": "2026-11-30T07:52:22Z",
+"disabled": false
+},
+"mem0ai/mem0": {
+"s": 200,
+"full": "mem0ai/mem0",
+"stars": 70081,
+"arch": false,
+"pushed": "2026-12-04T15:29:48Z",
+"disabled": false
+},
+"topoteretes/cognee": {
+"s": 200,
+"full": "topoteretes/cognee",
+"stars": 33847,
+"arch": false,
+"pushed": "2026-12-04T20:26:58Z",
+"disabled": false
+},
+"CherryHQ/cherry-studio": {
+"s": 200,
+"full": "CherryHQ/cherry-studio",
+"stars": 54144,
+"arch": false,
+"pushed": "2026-12-05T10:23:38Z",
+"disabled": false
+},
+"winfunc/opcode": {
+"s": 200,
+"full": "winfunc/opcode",
+"stars": 22487,
+"arch": false,
+"pushed": "2026-11-06T14:23:42Z",
+"disabled": false
+},
+"farion1231/cc-switch": {
+"s": 200,
+"full": "farion1231/cc-switch",
+"stars": 159260,
+"arch": false,
+"pushed": "2026-12-05T07:43:47Z",
+"disabled": false
+},
+"siteboon/claudecodeui": {
+"s": 200,
+"full": "siteboon/claudecodeui",
+"stars": 14914,
+"arch": false,
+"pushed": "2026-12-04T07:59:42Z",
+"disabled": false
+},
+"slopus/happy": {
+"s": 200,
+"full": "slopus/happy",
+"stars": 24981,
+"arch": false,
+"pushed": "2026-12-05T05:05:54Z",
+"disabled": false
+},
+"pungme/superagent-desktop": {
+"s": 200,
+"full": "pungme/superagent-desktop",
+"stars": 40,
+"arch": false,
+"pushed": "2026-12-05T09:14:11Z",
+"disabled": false
+},
+"baocode-dev/baocode": {
+"s": 200,
+"full": "baocode-dev/baocode",
+"stars": 1045,
+"arch": false,
+"pushed": "2026-12-04T11:52:09Z",
+"disabled": false
+},
+"m1ckc3s/claude-status-bar": {
+"s": 200,
+"full": "m1ckc3s/claude-status-bar",
+"stars": 741,
+"arch": false,
+"pushed": "2026-10-20T08:36:32Z",
+"disabled": false
+},
+"SuperClaude-Org/SuperClaude_Framework": {
+"s": 200,
+"full": "SuperClaude-Org/SuperClaude_Framework",
+"stars": 23982,
+"arch": false,
+"pushed": "2026-12-03T15:42:46Z",
+"disabled": false
+},
+"davila7/claude-code-templates": {
+"s": 200,
+"full": "davila7/claude-code-templates",
+"stars": 34803,
+"arch": false,
+"pushed": "2026-12-05T03:13:24Z",
+"disabled": false
+},
+"affaan-m/ECC": {
+"s": 200,
+"full": "affaan-m/ECC",
+"stars": 316766,
+"arch": false,
+"pushed": "2026-12-01T22:33:12Z",
+"disabled": false
+},
+"maxritter/qualitylayer": {
+"s": 200,
+"full": "maxritter/qualitylayer",
+"stars": 2175,
+"arch": false,
+"pushed": "2026-12-05T10:20:50Z",
+"disabled": false
+},
+"nyatinte/ccexp": {
+"s": 200,
+"full": "nyatinte/ccexp",
+"stars": 270,
+"arch": false,
+"pushed": "2026-11-28T17:40:43Z",
+"disabled": false
+},
+"smixs/awesome-claude-output-styles": {
+"s": 200,
+"full": "smixs/awesome-claude-output-styles",
+"stars": 155,
+"arch": false,
+"pushed": "2026-08-22T03:09:47Z",
+"disabled": false
+},
+"ccusage/ccusage": {
+"s": 200,
+"full": "ccusage/ccusage",
+"stars": 19746,
+"arch": false,
+"pushed": "2026-12-05T06:06:39Z",
+"disabled": false
+},
+"Necmttn/ax": {
+"s": 200,
+"full": "Necmttn/ax",
+"stars": 124,
+"arch": false,
+"pushed": "2026-11-28T19:46:33Z",
+"disabled": false
+},
+"alexeyw/lot-map": {
+"s": 200,
+"full": "alexeyw/lot-map",
+"stars": 1254,
+"arch": false,
+"pushed": "2026-12-01T13:35:09Z",
+"disabled": false
+},
+"karanb192/cache-tax": {
+"s": 200,
+"full": "karanb192/cache-tax",
+"stars": 490,
+"arch": false,
+"pushed": "2026-12-05T08:47:33Z",
+"disabled": false
+},
+"kelviq/tare": {
+"s": 200,
+"full": "kelviq/tare",
+"stars": 304,
+"arch": false,
+"pushed": "2026-08-28T05:05:17Z",
+"disabled": false
+},
+"stefanprodan/cctop": {
+"s": 200,
+"full": "stefanprodan/cctop",
+"stars": 150,
+"arch": false,
+"pushed": "2026-11-23T15:47:47Z",
+"disabled": false
+},
+"lambdalisue/cclens": {
+"s": 200,
+"full": "lambdalisue/cclens",
+"stars": 144,
+"arch": false,
+"pushed": "2026-12-05T04:16:43Z",
+"disabled": false
+},
+"nicedreamzapp/claude-code-local": {
+"s": 200,
+"full": "nicedreamzapp/claude-code-local",
+"stars": 3613,
+"arch": false,
+"pushed": "2026-12-05T07:01:56Z",
+"disabled": false
+},
+"musistudio/claude-code-router": {
+"s": 200,
+"full": "musistudio/claude-code-router",
+"stars": 38481,
+"arch": false,
+"pushed": "2026-11-21T10:16:35Z",
+"disabled": false
+},
+"fynnfluegge/agtx": {
+"s": 200,
+"full": "fynnfluegge/agtx",
+"stars": 1759,
+"arch": false,
+"pushed": "2026-11-29T08:44:19Z",
+"disabled": false
+},
+"therealarthur/myrlin-workbook": {
+"s": 200,
+"full": "therealarthur/myrlin-workbook",
+"stars": 388,
+"arch": false,
+"pushed": "2026-10-14T18:34:56Z",
+"disabled": false
+},
+"Astro-Han/claude-pace": {
+"s": 200,
+"full": "Astro-Han/claude-pace",
+"stars": 248,
+"arch": false,
+"pushed": "2026-11-10T01:21:41Z",
+"disabled": false
+},
+"sirmalloc/ccstatusline": {
+"s": 200,
+"full": "sirmalloc/ccstatusline",
+"stars": 13736,
+"arch": false,
+"pushed": "2026-11-30T08:45:41Z",
+"disabled": false
+},
+"Haleclipse/CCometixLine": {
+"s": 200,
+"full": "Haleclipse/CCometixLine",
+"stars": 3581,
+"arch": false,
+"pushed": "2026-11-01T19:30:56Z",
+"disabled": false
+},
+"leeguooooo/claude-code-usage-bar": {
+"s": 200,
+"full": "leeguooooo/claude-code-usage-bar",
+"stars": 397,
+"arch": false,
+"pushed": "2026-12-03T05:30:50Z",
+"disabled": false
+},
+"Wangnov/claude-code-statusline-pro": {
+"s": 200,
+"full": "Wangnov/claude-code-statusline-pro",
+"stars": 241,
+"arch": false,
+"pushed": "2026-12-01T22:37:38Z",
+"disabled": false
+},
+"Nanako0129/coralline": {
+"s": 200,
+"full": "Nanako0129/coralline",
+"stars": 556,
+"arch": false,
+"pushed": "2026-11-25T15:32:13Z",
+"disabled": false
+},
+"Autumn1337/better-statusline": {
+"s": 200,
+"full": "Autumn1337/better-statusline",
+"stars": 421,
+"arch": false,
+"pushed": "2026-10-07T02:56:59Z",
+"disabled": false
+},
+"robonuggets/ribbon": {
+"s": 200,
+"full": "robonuggets/ribbon",
+"stars": 259,
+"arch": false,
+"pushed": "2026-10-20T01:24:54Z",
+"disabled": false
+},
+"Owloops/claude-powerline": {
+"s": 200,
+"full": "Owloops/claude-powerline",
+"stars": 1186,
+"arch": false,
+"pushed": "2026-11-29T09:51:38Z",
+"disabled": false
+},
+"Alishahryar1/free-claude-code": {
+"s": 200,
+"full": "Alishahryar1/free-claude-code",
+"stars": 76830,
+"arch": false,
+"pushed": "2026-12-03T22:46:42Z",
+"disabled": false
+},
+"Kilo-Org/kilocode": {
+"s": 200,
+"full": "Kilo-Org/kilocode",
+"stars": 28208,
+"arch": false,
+"pushed": "2026-12-05T09:32:17Z",
+"disabled": false
+},
+"BloopAI/vibe-kanban": {
+"s": 200,
+"full": "BloopAI/vibe-kanban",
+"stars": 28914,
+"arch": false,
+"pushed": "2026-12-05T09:43:04Z",
+"disabled": false
+},
+"code-yeongyu/oh-my-openagent": {
+"s": 200,
+"full": "code-yeongyu/oh-my-openagent",
+"stars": 71330,
+"arch": false,
+"pushed": "2026-12-05T09:57:04Z",
+"disabled": false
+},
+"humanlayer/humanlayer": {
+"s": 200,
+"full": "humanlayer/humanlayer",
+"stars": 13001,
+"arch": false,
+"pushed": "2026-12-03T15:30:57Z",
+"disabled": false
+},
+"mufeedvh/code2prompt": {
+"s": 200,
+"full": "mufeedvh/code2prompt",
+"stars": 7776,
+"arch": false,
+"pushed": "2026-11-27T18:23:15Z",
+"disabled": false
+},
+"hesreallyhim/awesome-claude-code": {
+"s": 200,
+"full": "hesreallyhim/awesome-claude-code",
+"stars": 59410,
+"arch": false,
+"pushed": "2026-12-05T09:06:33Z",
+"disabled": false
+},
+"JSONbored/awesome-claude": {
+"s": 200,
+"full": "JSONbored/awesome-claude",
+"stars": 308,
+"arch": false,
+"pushed": "2026-12-03T07:49:35Z",
+"disabled": false
+},
+"shareAI-lab/learn-claude-code": {
+"s": 200,
+"full": "shareAI-lab/learn-claude-code",
+"stars": 81341,
+"arch": false,
+"pushed": "2026-11-15T13:41:46Z",
+"disabled": false
+},
+"wesammustafa/Claude-Code-Quest": {
+"s": 200,
+"full": "wesammustafa/Claude-Code-Quest",
+"stars": 3747,
+"arch": false,
+"pushed": "2026-12-04T19:16:20Z",
+"disabled": false
+},
+"x1xhlol/system-prompts-and-models-of-ai-tools": {
+"s": 200,
+"full": "x1xhlol/system-prompts-and-models-of-ai-tools",
+"stars": 145030,
+"arch": false,
+"pushed": "2026-10-12T15:19:01Z",
+"disabled": false
+},
+"fcakyon/claude-codex-settings": {
+"s": 200,
+"full": "fcakyon/claude-codex-settings",
+"stars": 1225,
+"arch": false,
+"pushed": "2026-12-05T06:54:01Z",
+"disabled": false
+}
+}
