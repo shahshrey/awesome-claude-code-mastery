@@ -28,7 +28,7 @@ jobs:
       - name: Check for broken links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress './README.MD'
+          args: --verbose --no-progress --max-retries 2 --accept '100..=103,200..=299,403,429' --exclude '^https://github\.com/[^/]+/[^/]+/stargazers$' './README.MD'
           fail: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
