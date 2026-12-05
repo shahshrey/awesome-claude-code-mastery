@@ -479,6 +479,7 @@ Earlier in 2026:
 | 🔧 [linear](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/linear) | Project Management | Linear issue tracking via MCP |
 | 🔧 [asana](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/asana) | Project Management | Asana integration via MCP |
 | 🔧 [laravel-boost](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/laravel-boost) | Framework | Laravel framework boost with best-practices skill |
+| 🔧 [Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin) | Image & Video | Official vendor plugin from Kling AI, not in the `claude-plugins-official` marketplace. Hosted MCP server at `https://kling.ai/mcp/plugin`; OAuth and paid credits |
 
 > Additional official integrations in the marketplace: `atlassian` (Jira/Confluence), `notion`, `figma`, `vercel`, `sentry`
 
