@@ -331,6 +331,7 @@ Earlier in 2026:
 | 🔧 [solana-foundation/solana-dev-skill](https://github.com/solana-foundation/solana-dev-skill) | 398 | Solana blockchain development skill |
 | 🔧 [Aaronontheweb/dotnet-skills](https://github.com/Aaronontheweb/dotnet-skills) | 608 | .NET development skills |
 | 🔧 [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 14k+ | Marketing skills — CRO, copywriting, SEO, analytics, and growth engineering |
+| 🔧 [moonlitnayeem/fairvalid-ai](https://github.com/moonlitnayeem/fairvalid-ai) | 0 | Official FairValid email-verification and FairMatch skills for Claude Code; uses hosted MCP with account, shared free credits, then paid usage |
 | 🔧 [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4.3k+ | Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP |
 | 🔧 [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | 2k+ | Epic Games' Unreal Engine skills packaged as a Claude Code plugin |
 | 🔧 [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 56.8k+ | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
