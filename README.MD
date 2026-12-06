@@ -1395,6 +1395,7 @@ Earlier in 2026:
 
 - 📗 [Free Claude Code Setup: Use Claude Code Without a Subscription](https://medium.com/@aainabatool.ai/free-claude-code-setup-use-claude-code-without-a-subscription-9a7db3efce16) — Step-by-step setup with free API credits, Vertex AI, and Bedrock
 - 📗 [Claude Free vs Pro vs Max 2026: Which Plan Is Worth It?](https://freeacademy.ai/blog/claude-free-vs-pro-vs-max-comparison-2026) — Detailed plan comparison to help decide if free tier is enough
+- 🔧 [Free LLM API Hub](https://freellmapihub.com) — Dated list of LLM APIs with a free tier or trial credits, with OpenAI-compatible base URLs for routers such as claude-code-router, plus an MCP server (`free-llm-api-hub-mcp`) you can add to Claude Code
 
 ### Proxy Tools (Use Claude Code with Free/Alternative Backends)
 
