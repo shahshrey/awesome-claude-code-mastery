@@ -1044,7 +1044,7 @@ Earlier in 2026:
 
 - 📗 [Deploying Claude Agent SDK on Amazon Bedrock AgentCore - AWS](https://builder.aws.com/content/30O5JJPjEeCugL5MAfSM9TTcd9p/deploying-claude-agent-sdk-on-amazon-bedrock-agentcore-runtime)
 - 📗 [Using Vercel Sandbox to Run Claude Agent SDK - Vercel](https://vercel.com/kb/guide/using-vercel-sandbox-claude-agent-sdk)
-- 📗 [Enterprise Deployment Guide for AI Agents with Claude SDK - MintMCP](https://www.mintmcp.com/blog/enterprise-development-guide-ai-agents)
+- 📗 [Enterprise Deployment Guide for AI Agents with Claude SDK - Mintive (formerly MintMCP)](https://mintive.com/blog/enterprise-development-guide-ai-agents)
 
 > For deploying Claude Code itself on AWS Bedrock, Google Vertex AI, or Microsoft Foundry, see [☁️ Cloud Provider Integrations](#️-cloud-provider-integrations).
 
