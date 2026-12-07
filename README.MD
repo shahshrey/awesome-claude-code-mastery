@@ -488,6 +488,7 @@ Earlier in 2026:
 | 🔧 [fakechat](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/fakechat) | Testing | Localhost iMessage-style web chat for Claude Code, a test surface with file upload and edits |
 | 🔧 [terraform](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/terraform) | Infrastructure | Terraform MCP server for Infrastructure as Code automation |
 | 🔧 [Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin) | Image & Video | Official vendor plugin from Kling AI, not in the `claude-plugins-official` marketplace. Hosted MCP server at `https://kling.ai/mcp/plugin`; OAuth and paid credits |
+| 🔧 [Buddy Plugin](https://github.com/buddy/buddy-plugin) | Infrastructure | Official vendor plugin from Buddy.Works, not in the `claude-plugins-official` marketplace. Skill, slash commands and a PR review subagent that deploy to sandboxes, open tunnels, run pipelines and review pull requests through the `bdy` CLI; Buddy account required, 14-day trial then paid plans |
 
 > Additional official integrations in the marketplace: `atlassian` (Jira/Confluence), `notion`, `figma`, `vercel`, `sentry`
 
