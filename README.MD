@@ -995,6 +995,7 @@ Earlier in 2026:
 | 🔧 [Figma MCP Server](https://www.deeplearning.ai/short-courses/claude-code-a-highly-agentic-coding-assistant/) | Design tool integration |
 | 🔧 [Sentry MCP Server](https://www.getclockwise.com/blog/claude-code-mcp-tools-integration) | Error monitoring |
 | 🔧 [ContextStream](https://contextstream.io) | Shared project context for Cursor, Claude Code, Codex, Grok ([MCP](https://mcp.contextstream.io/mcp), [OSS](https://github.com/contextstream/mcp-server)) |
+| 🔧 [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | Official MIT hosted MCP servers (keyless docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards |
 
 ### Twitter/X Integration
 
