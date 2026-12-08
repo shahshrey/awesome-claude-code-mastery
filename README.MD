@@ -744,6 +744,7 @@ Earlier in 2026:
 |------------|-------|-------------|
 | 🔧 [automazeio/ccpm](https://github.com/automazeio/ccpm) | 7.6k+ | Project management using GitHub Issues and Git worktrees for parallel agents |
 | 🔧 [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code) | 7.9k+ | Autonomous AI development loop with intelligent exit detection |
+| 🔧 [intentic/intentic](https://github.com/intentic/intentic) | 104 | Web and desktop workspace that runs Claude Code sessions in parallel (Codex, Grok, Kimi Code and Antigravity too), each in a Docker sandbox with its own git worktree; sessions keep running after the browser closes and every change goes through per-hunk diff review |
 | 🔧 [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 14k+ | Desktop app (macOS, Windows, Linux) that runs many Claude Code sessions in parallel git worktrees alongside Codex, Cursor and other agents, with an orchestrator agent splitting the work and a Kanban board tracking each PR through CI and review |
 | 🔧 [razzant/claudexor](https://github.com/razzant/claudexor) | 85 | Local-first control plane for Claude Code, Codex, Cursor, and OpenCode with profile-aware quota routing, multi-model review, and best-of-N runs |
 | 🔧 [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | 6.4k+ | Manage Claude Code, Aider, Codex, OpenCode, and Amp in a single TUI |
