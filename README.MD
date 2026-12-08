@@ -340,6 +340,7 @@ Earlier in 2026:
 | 🔧 [Socialpranker/deepdive](https://github.com/Socialpranker/deepdive) | 367 | Deepdive skill for Claude Code — 12-phase research pipeline: plan-review gate, parallel sub-agent search, claims-ledger triangulation with dissent protection,… |
 | 🔧 [secondsky/claude-skills](https://github.com/secondsky/claude-skills) | 248 | Production-ready skills for Claude Code CLI - Cloudflare, React, Tailwind v4, and AI integrations |
 | 🔧 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2.6k+ | Motion graphics and video skills for Claude Code: kinetic typography, explainers, data animation and lower thirds (MIT) |
+| 🔧 [humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill) | 89 | Document-level AI humanizer skill for Claude Code and Codex: rewrites a whole .docx/.pptx, or only the passages a Turnitin/iThenticate AI report flagged, in place and in the document's own language (35 languages, incl. Arabic), keeping formatting, tables, citations and formulas intact |
 
 ### Generators & Tools
 
