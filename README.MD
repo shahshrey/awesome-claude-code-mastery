@@ -572,6 +572,7 @@ Earlier in 2026:
 | 🔧 [Eigenwise/eigenwise-toolshed](https://github.com/Eigenwise/eigenwise-toolshed) | 285 | Claude Code plugins for the work that keeps coming back: repo maps, conditional rules, ticketed parallel work, extra subscription models, local usage metrics, and… |
 | 🔧 [xai-org/grok-build-plugin-cc](https://github.com/xai-org/grok-build-plugin-cc) | 281 | Claude Code plugin that delegates reviews, rescue tasks, and session transfer to the Grok Build CLI |
 | 🔧 [safety-research/thimble](https://github.com/safety-research/thimble) | 117 | thimble is a Claude Code plugin for making sense of agent outputs |
+| 🔧 [CrakSEO/crakseo-mcp-plugins](https://github.com/CrakSEO/crakseo-mcp-plugins) | 0 | Official CrakSEO plugins for its hosted SEO MCP servers: keyword research, SERPs, rank checks, backlinks, site audits, Search Console and AI search visibility (paid per call) |
 
 ### Tutorials & Guides
 
