@@ -1279,6 +1279,7 @@ Earlier in 2026:
 | 🔧 [mem0ai/mem0](https://github.com/mem0ai/mem0) | 49.9k+ | Universal memory layer for AI Agents — official Mem0 library with MCP server for Claude Code integration |
 | 🔧 [topoteretes/cognee](https://github.com/topoteretes/cognee) | 13.7k+ | Knowledge Engine for AI Agent Memory — graph-based memory in 6 lines of code, MCP-compatible |
 | 🔧 [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | — | Automatic context memory for Claude, VS Code, Cursor — semantic search with ChromaDB |
+| 🔧 [walkover-mcp/ekamula](https://github.com/walkover-mcp/ekamula) | 0 | Ekamula, official vendor MCP server from Walkover: long-term memory for your AI. Personal and organization memory behind one remote endpoint (`https://mcp.ekamula.com/mcp`, OAuth); install with `claude mcp add --transport http ekamula https://mcp.ekamula.com/mcp` |
 
 ### Community Discussions
 
