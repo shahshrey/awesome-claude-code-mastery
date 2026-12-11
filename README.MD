@@ -1307,6 +1307,7 @@ Earlier in 2026:
 | 🔧 [pungme/superagent-desktop](https://github.com/pungme/superagent-desktop) | 26 | macOS desktop app giving Claude Code a real browser, an iOS Simulator, and a phone companion for remote monitoring |
 | 🔧 [baocode-dev/baocode](https://github.com/baocode-dev/baocode) | 710 | Awesome GUI for Claude Code CLI✨  https://baocode.dev |
 | 🔧 [m1ckc3s/claude-status-bar](https://github.com/m1ckc3s/claude-status-bar) | 731 | Menu bar status indicator for Claude Code |
+| 🔧 [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | 7.7k+ | Local-first desktop workspace that runs an installed Claude Code CLI as a project agent alongside built-in specialists |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
 
