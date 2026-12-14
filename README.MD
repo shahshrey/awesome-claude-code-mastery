@@ -563,6 +563,7 @@ Earlier in 2026:
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 🔧 [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 79 | Claude Code plugin to audit sites, check links, group keywords, plan content, and make structured data |
+| 🔧 [ClickHouse/loom](https://github.com/ClickHouse/loom) | 324 | Claude Code plugin for ClickHouse Loom, a self-hosted memory server: loads context at session start, shows a file's saved lessons before an edit, and keeps each lesson linked to the code it describes |
 | 🔧 [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | 4.5k+ | Real-time HUD showing context usage %, active tools, running agents, and todo progress |
 | 🔧 [YishenTu/claudian](https://github.com/YishenTu/claudian) | 3.8k+ | Obsidian plugin that embeds Claude Code as an AI collaborator inside your vault |
 | 🔧 [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | 7.8k+ | JetBrains / IntelliJ IDEA GUI Plugin for Claude Code |
