@@ -998,6 +998,7 @@ Earlier in 2026:
 | 🔧 [Zapier MCP Server](https://zapier.com/blog/claude-mcp-servers/) | Workflow automation |
 | 🔧 [Figma MCP Server](https://www.deeplearning.ai/short-courses/claude-code-a-highly-agentic-coding-assistant/) | Design tool integration |
 | 🔧 [Sentry MCP Server](https://www.getclockwise.com/blog/claude-code-mcp-tools-integration) | Error monitoring |
+| 🔧 [CalculatorLib](https://calculatorlib.com/mcp/docs) | 8,000+ calculators (finance, tax and payroll, health, math, dates), unit conversion and a step-by-step math solver, with the formula and inputs behind each result; remote MCP (`claude mcp add --transport http calculatorlib https://calculatorlib.com/mcp`), no auth required, optional OAuth |
 | 🔧 [ContextStream](https://contextstream.io) | Shared project context for Cursor, Claude Code, Codex, Grok ([MCP](https://mcp.contextstream.io/mcp), [OSS](https://github.com/contextstream/mcp-server)) |
 | 🔧 [Kleo](https://kleooai.com/video-generation-mcp) | AI video, image, voice and music generation from Claude Code (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro) and narrated 4K films; remote MCP (`claude mcp add --transport http kleo https://mcp.kleooai.com/mcp`), OAuth and paid credits |
 | 🔧 [LogBrew](https://logbrew.co/en/mcp-server) | Production errors, logs, and traces for Claude Code to read while it fixes a bug; remote MCP (`claude mcp add --transport http logbrew https://logbrew.co/mcp`), OAuth, generous free tier |
