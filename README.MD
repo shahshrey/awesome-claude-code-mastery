@@ -857,6 +857,8 @@ Earlier in 2026:
 | Repository | Stars | Description |
 |------------|-------|-------------|
 | 🔧 [AlexGladkov/claude-in-mobile](https://github.com/AlexGladkov/claude-in-mobile) | 145 | "Claude in Chrome" for mobile — Android (ADB), iOS Simulator, and Compose Multiplatform Desktop |
+| 🔧 [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) | 1 | ~8 MB Rust MCP server for signed-in Chrome tabs (MV3 extension), desktop GUI, persistent PTY shells, and filesystem on Windows, Linux, and macOS |
+
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
 
