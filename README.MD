@@ -343,6 +343,7 @@ Earlier in 2026:
 | 🔧 [secondsky/claude-skills](https://github.com/secondsky/claude-skills) | 248 | Production-ready skills for Claude Code CLI - Cloudflare, React, Tailwind v4, and AI integrations |
 | 🔧 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2.6k+ | Motion graphics and video skills for Claude Code: kinetic typography, explainers, data animation and lower thirds (MIT) |
 | 🔧 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99k+ | Official HyperFrames skills and Claude Code plugin from HeyGen: write videos as HTML and render them to MP4 (Apache 2.0) |
+| 🔧 [magichourhq/skills](https://github.com/magichourhq/skills) | 20 | Official AI video, image, and audio generation skills from Magic Hour for Claude Code via Magic Hour MCP or API; requires a Magic Hour API key/account (MIT) |
 
 ### Generators & Tools
 
