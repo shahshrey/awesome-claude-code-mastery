@@ -1004,6 +1004,7 @@ Earlier in 2026:
 | 🔧 [ContextStream](https://contextstream.io) | Shared project context for Cursor, Claude Code, Codex, Grok ([MCP](https://mcp.contextstream.io/mcp), [OSS](https://github.com/contextstream/mcp-server)) |
 | 🔧 [Kleo](https://kleooai.com/video-generation-mcp) | AI video, image, voice and music generation from Claude Code (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro) and narrated 4K films; remote MCP (`claude mcp add --transport http kleo https://mcp.kleooai.com/mcp`), OAuth and paid credits |
 | 🔧 [LogBrew](https://logbrew.co/en/mcp-server) | Production errors, logs, and traces for Claude Code to read while it fixes a bug; remote MCP (`claude mcp add --transport http logbrew https://logbrew.co/mcp`), OAuth, generous free tier |
+| 🔧 [SeedTopic](https://seedtopic.com/api-docs?lang=en#playground) | Official zero-dependency Python 3.10+ stdio MCP server (`v0.2.0`) for Reddit subreddit rule pre-checks, logged-out visibility verification, and compliant publishing from Claude Code; runs offline without an API key via `--demo`, with free browser [Subreddit Precheck](https://seedtopic.com/tools/subreddit-precheck) and pay-per-order credits ([OSS](https://github.com/Pocketaigc/seedtopic-mcp)) |
 
 ### Twitter/X Integration
 
