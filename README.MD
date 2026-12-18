@@ -1005,6 +1005,7 @@ Earlier in 2026:
 | 🔧 [ContextStream](https://contextstream.io) | Shared project context for Cursor, Claude Code, Codex, Grok ([MCP](https://mcp.contextstream.io/mcp), [OSS](https://github.com/contextstream/mcp-server)) |
 | 🔧 [Kleo](https://kleooai.com/video-generation-mcp) | AI video, image, voice and music generation from Claude Code (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro) and narrated 4K films; remote MCP (`claude mcp add --transport http kleo https://mcp.kleooai.com/mcp`), OAuth and paid credits |
 | 🔧 [LogBrew](https://logbrew.co/en/mcp-server) | Production errors, logs, and traces for Claude Code to read while it fixes a bug; remote MCP (`claude mcp add --transport http logbrew https://logbrew.co/mcp`), OAuth, generous free tier |
+| 🔧 [Equibles](https://equibles.com/mcp) | US stock market data in Claude Code: financial statements and SEC filings, earnings-call transcripts, institutional (13F) and insider holdings, prices and options; remote MCP (`claude mcp add --transport http equibles https://mcp.equibles.com/mcp`), OAuth, free tier |
 
 ### Twitter/X Integration
 
