@@ -991,6 +991,7 @@ Earlier in 2026:
 |-----------------------|-------|-------------|
 | 🔧 [mcpmarket.com](https://mcpmarket.com) | — | MCP server marketplace with Claude Code skill reference and curated integrations |
 | 🔧 [xpack-ai/XPack-MCP-Marketplace](https://github.com/xpack-ai/XPack-MCP-Marketplace) | 158 | World's first open-source MCP monetization platform — create and sell your own MCP server in minutes |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 #### Commercial MCP Servers
 
