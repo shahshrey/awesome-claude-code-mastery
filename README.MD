@@ -344,6 +344,7 @@ Earlier in 2026:
 | 🔧 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2.6k+ | Motion graphics and video skills for Claude Code: kinetic typography, explainers, data animation and lower thirds (MIT) |
 | 🔧 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99k+ | Official HyperFrames skills and Claude Code plugin from HeyGen: write videos as HTML and render them to MP4 (Apache 2.0) |
 | 🔧 [magichourhq/skills](https://github.com/magichourhq/skills) | 20 | Official AI video, image, and audio generation skills from Magic Hour for Claude Code via Magic Hour MCP or API; requires a Magic Hour API key/account (MIT) |
+| 🔧 [ops0-ai/oxid](https://github.com/ops0-ai/oxid) | 78 | Claude Code skill for planning and applying Terraform and OpenTofu with oxid: per-resource locks, stale-plan refusal, run history and SQL over state |
 
 ### Generators & Tools
 
@@ -492,6 +493,7 @@ Earlier in 2026:
 | 🔧 [fakechat](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/fakechat) | Testing | Localhost iMessage-style web chat for Claude Code, a test surface with file upload and edits |
 | 🔧 [terraform](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/terraform) | Infrastructure | Terraform MCP server for Infrastructure as Code automation |
 | 🔧 [Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin) | Image & Video | Official vendor plugin from Kling AI, not in the `claude-plugins-official` marketplace. Hosted MCP server at `https://kling.ai/mcp/plugin`; OAuth and paid credits |
+| 🔧 [BrewPage Plugin](https://github.com/kochetkov-ma/brewpage-publish-plugins) | Publishing | Official vendor plugin from BrewPage, not in the `claude-plugins-official` marketplace. Skill plus hosted MCP server at `https://brewpage.app/mcp` to publish and update HTML pages, Markdown, files and static sites and get an HTTPS link back; free, no account needed, optional OAuth sign-in (MIT) |
 | 🔧 [Buddy Plugin](https://github.com/buddy/buddy-plugin) | Infrastructure | Official vendor plugin from Buddy.Works, not in the `claude-plugins-official` marketplace. Skill, slash commands and a PR review subagent that deploy to sandboxes, open tunnels, run pipelines and review pull requests through the `bdy` CLI; Buddy account required, 14-day trial then paid plans |
 | 🔧 [Sprites Plugin](https://github.com/sprites-ai/claude-plugins) | Marketing | Official vendor plugin from Sprites, not in the `claude-plugins-official` marketplace. Hosted MCP server at `https://mcp.sprites.ai/mcp` for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads; OAuth sign-in, every change proposed for approval first; Sprites account required |
 
@@ -962,6 +964,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
+| 🔧 [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) | 84 | Generate Suno tracks or lyrics from Claude Code and query an existing task through the metered Ace Data Cloud API |
 | 🔧 [oraios/serena](https://github.com/oraios/serena) | 22k+ | Semantic retrieval and editing capabilities |
 | 🔧 [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 15k+ | Build n8n workflows with Claude |
 | 🔧 [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | 9.4k+ | Easiest way to interact with MCP servers |
@@ -1006,6 +1009,8 @@ Earlier in 2026:
 | 🔧 [ContextStream](https://contextstream.io) | Shared project context for Cursor, Claude Code, Codex, Grok ([MCP](https://mcp.contextstream.io/mcp), [OSS](https://github.com/contextstream/mcp-server)) |
 | 🔧 [Kleo](https://kleooai.com/video-generation-mcp) | AI video, image, voice and music generation from Claude Code (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro) and narrated 4K films; remote MCP (`claude mcp add --transport http kleo https://mcp.kleooai.com/mcp`), OAuth and paid credits |
 | 🔧 [LogBrew](https://logbrew.co/en/mcp-server) | Production errors, logs, and traces for Claude Code to read while it fixes a bug; remote MCP (`claude mcp add --transport http logbrew https://logbrew.co/mcp`), OAuth, generous free tier |
+| 🔧 [Unhidea Research MCP](https://unhidea.com/en/mcp) | Institutional equity research commentary, cross-bank briefings, live market flash, calendars, Congress trades, and SPX options stress for Claude Code via remote MCP (`claude mcp add --transport http unhidea https://mcp.unhidea.com/mcp`), OAuth 2.0 (`research:read`), paid membership |
+| 🔧 [Agnost AI](https://docs.agnost.ai/agnost-mcp-server) | An AI agent's production conversations, tool calls and failure patterns for Claude Code to query, and evals it can set up and run from chat; remote MCP (`claude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp`), OAuth, free plan |
 
 ### Twitter/X Integration
 
@@ -1306,6 +1311,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
+| 🔧 [alookai/alook](https://github.com/alookai/alook) | 1.6k+ | Open-source collaborative workspace connecting local Claude Code, Codex, and OpenCode agents into shared team channels with persistent memory |
 | 🔧 [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 42k+ | Unified AI access with Agent capabilities in one desktop app |
 | 🔧 [winfunc/opcode](https://github.com/winfunc/opcode) | 21k+ | GUI app and Toolkit - create custom agents, manage sessions |
 | 🔧 [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 28k+ | Cross-platform desktop All-in-One assistant for Claude Code, Codex & Gemini |
