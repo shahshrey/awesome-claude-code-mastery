@@ -994,7 +994,6 @@ Earlier in 2026:
 |-----------------------|-------|-------------|
 | 🔧 [mcpmarket.com](https://mcpmarket.com) | — | MCP server marketplace with Claude Code skill reference and curated integrations |
 | 🔧 [xpack-ai/XPack-MCP-Marketplace](https://github.com/xpack-ai/XPack-MCP-Marketplace) | 158 | World's first open-source MCP monetization platform — create and sell your own MCP server in minutes |
-| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 #### Commercial MCP Servers
 
@@ -1284,6 +1283,7 @@ Earlier in 2026:
 | 🔧 [nameforjt-afk/session-knowledge](https://github.com/nameforjt-afk/session-knowledge) | 307 | Turn your Claude Code session history into a searchable local knowledge base — 13 MCP tools, pure stdlib, nothing leaves your machine |
 | 🔧 [Avijit07x/claude-db](https://github.com/Avijit07x/claude-db) | 235 | Free, open-source memory for Claude Code. Your own database, no cloud, no subscription. |
 | 🔧 [anshulforyou/grandma](https://github.com/anshulforyou/grandma) | 118 | A memory layer for Claude Code that learns as you work. Persistent, per-context memory as plain markdown in your own git repo. No server, no telemetry. |
+| 🔧 [ReMynd](https://remyndai.com) | — | Desktop app for Mac and Windows that keeps a local, searchable record of your screen and calls; a CLI, a skill and a local stdio MCP server let Claude Code search that history |
 
 ### MCP Memory Servers
 
