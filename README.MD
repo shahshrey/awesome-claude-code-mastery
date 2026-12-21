@@ -1008,6 +1008,7 @@ Earlier in 2026:
 | 🔧 [ContextStream](https://contextstream.io) | Shared project context for Cursor, Claude Code, Codex, Grok ([MCP](https://mcp.contextstream.io/mcp), [OSS](https://github.com/contextstream/mcp-server)) |
 | 🔧 [Kleo](https://kleooai.com/video-generation-mcp) | AI video, image, voice and music generation from Claude Code (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro) and narrated 4K films; remote MCP (`claude mcp add --transport http kleo https://mcp.kleooai.com/mcp`), OAuth and paid credits |
 | 🔧 [LogBrew](https://logbrew.co/en/mcp-server) | Production errors, logs, and traces for Claude Code to read while it fixes a bug; remote MCP (`claude mcp add --transport http logbrew https://logbrew.co/mcp`), OAuth, generous free tier |
+| 🔧 [Unhidea Research MCP](https://unhidea.com/en/mcp) | Institutional equity research commentary, cross-bank briefings, live market flash, calendars, Congress trades, and SPX options stress for Claude Code via remote MCP (`claude mcp add --transport http unhidea https://mcp.unhidea.com/mcp`), OAuth 2.0 (`research:read`), paid membership |
 | 🔧 [Agnost AI](https://docs.agnost.ai/agnost-mcp-server) | An AI agent's production conversations, tool calls and failure patterns for Claude Code to query, and evals it can set up and run from chat; remote MCP (`claude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp`), OAuth, free plan |
 
 ### Twitter/X Integration
