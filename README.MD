@@ -344,6 +344,7 @@ Earlier in 2026:
 | 🔧 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2.6k+ | Motion graphics and video skills for Claude Code: kinetic typography, explainers, data animation and lower thirds (MIT) |
 | 🔧 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99k+ | Official HyperFrames skills and Claude Code plugin from HeyGen: write videos as HTML and render them to MP4 (Apache 2.0) |
 | 🔧 [magichourhq/skills](https://github.com/magichourhq/skills) | 20 | Official AI video, image, and audio generation skills from Magic Hour for Claude Code via Magic Hour MCP or API; requires a Magic Hour API key/account (MIT) |
+| 🔧 [ops0-ai/oxid](https://github.com/ops0-ai/oxid) | 78 | Claude Code skill for planning and applying Terraform and OpenTofu with oxid: per-resource locks, stale-plan refusal, run history and SQL over state |
 
 ### Generators & Tools
 
