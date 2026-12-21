@@ -962,6 +962,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
+| 🔧 [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) | 84 | Generate Suno tracks or lyrics from Claude Code and query an existing task through the metered Ace Data Cloud API |
 | 🔧 [oraios/serena](https://github.com/oraios/serena) | 22k+ | Semantic retrieval and editing capabilities |
 | 🔧 [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 15k+ | Build n8n workflows with Claude |
 | 🔧 [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | 9.4k+ | Easiest way to interact with MCP servers |
