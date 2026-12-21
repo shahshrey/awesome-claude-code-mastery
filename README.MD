@@ -1305,6 +1305,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
+| 🔧 [alookai/alook](https://github.com/alookai/alook) | 1.6k+ | Open-source collaborative workspace connecting local Claude Code, Codex, and OpenCode agents into shared team channels with persistent memory |
 | 🔧 [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 42k+ | Unified AI access with Agent capabilities in one desktop app |
 | 🔧 [winfunc/opcode](https://github.com/winfunc/opcode) | 21k+ | GUI app and Toolkit - create custom agents, manage sessions |
 | 🔧 [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 28k+ | Cross-platform desktop All-in-One assistant for Claude Code, Codex & Gemini |
