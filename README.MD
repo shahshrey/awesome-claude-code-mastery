@@ -333,6 +333,7 @@ Earlier in 2026:
 | 🔧 [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 14k+ | Marketing skills — CRO, copywriting, SEO, analytics, and growth engineering |
 | 🔧 [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4.3k+ | Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads — connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP |
 | 🔧 [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | 2k+ | Epic Games' Unreal Engine skills packaged as a Claude Code plugin |
+| 🔧 [gnawbit/tabretake](https://github.com/gnawbit/tabretake) | 149 | Agent skill and local CLI that turns web app flows into repeatable README GIFs and 9:16 demo videos from editable JSON steps or screen recordings |
 | 🔧 [henriquegpb/microkit](https://github.com/henriquegpb/microkit) | 129 | Claude Code skill that audits a React interface for missing interaction feedback (async buttons with no pending or success state, destructive actions with no safeguard, tabs that jump, numbers that snap) and installs matching accessible components from the MicroKit shadcn registry (MIT) |
 | 🔧 [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 56.8k+ | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
 | 🔧 [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | 6.4k+ | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English. |
@@ -342,6 +343,8 @@ Earlier in 2026:
 | 🔧 [secondsky/claude-skills](https://github.com/secondsky/claude-skills) | 248 | Production-ready skills for Claude Code CLI - Cloudflare, React, Tailwind v4, and AI integrations |
 | 🔧 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2.6k+ | Motion graphics and video skills for Claude Code: kinetic typography, explainers, data animation and lower thirds (MIT) |
 | 🔧 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99k+ | Official HyperFrames skills and Claude Code plugin from HeyGen: write videos as HTML and render them to MP4 (Apache 2.0) |
+| 🔧 [magichourhq/skills](https://github.com/magichourhq/skills) | 20 | Official AI video, image, and audio generation skills from Magic Hour for Claude Code via Magic Hour MCP or API; requires a Magic Hour API key/account (MIT) |
+| 🔧 [ops0-ai/oxid](https://github.com/ops0-ai/oxid) | 78 | Claude Code skill for planning and applying Terraform and OpenTofu with oxid: per-resource locks, stale-plan refusal, run history and SQL over state |
 
 ### Generators & Tools
 
@@ -490,7 +493,9 @@ Earlier in 2026:
 | 🔧 [fakechat](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/fakechat) | Testing | Localhost iMessage-style web chat for Claude Code, a test surface with file upload and edits |
 | 🔧 [terraform](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/terraform) | Infrastructure | Terraform MCP server for Infrastructure as Code automation |
 | 🔧 [Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin) | Image & Video | Official vendor plugin from Kling AI, not in the `claude-plugins-official` marketplace. Hosted MCP server at `https://kling.ai/mcp/plugin`; OAuth and paid credits |
+| 🔧 [BrewPage Plugin](https://github.com/kochetkov-ma/brewpage-publish-plugins) | Publishing | Official vendor plugin from BrewPage, not in the `claude-plugins-official` marketplace. Skill plus hosted MCP server at `https://brewpage.app/mcp` to publish and update HTML pages, Markdown, files and static sites and get an HTTPS link back; free, no account needed, optional OAuth sign-in (MIT) |
 | 🔧 [Buddy Plugin](https://github.com/buddy/buddy-plugin) | Infrastructure | Official vendor plugin from Buddy.Works, not in the `claude-plugins-official` marketplace. Skill, slash commands and a PR review subagent that deploy to sandboxes, open tunnels, run pipelines and review pull requests through the `bdy` CLI; Buddy account required, 14-day trial then paid plans |
+| 🔧 [Sprites Plugin](https://github.com/sprites-ai/claude-plugins) | Marketing | Official vendor plugin from Sprites, not in the `claude-plugins-official` marketplace. Hosted MCP server at `https://mcp.sprites.ai/mcp` for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads; OAuth sign-in, every change proposed for approval first; Sprites account required |
 
 > Additional official integrations in the marketplace: `atlassian` (Jira/Confluence), `notion`, `figma`, `vercel`, `sentry`
 
@@ -748,6 +753,7 @@ Earlier in 2026:
 | 🔧 [automazeio/ccpm](https://github.com/automazeio/ccpm) | 7.6k+ | Project management using GitHub Issues and Git worktrees for parallel agents |
 | 🔧 [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code) | 7.9k+ | Autonomous AI development loop with intelligent exit detection |
 | 🔧 [intentic/intentic](https://github.com/intentic/intentic) | 104 | Web and desktop workspace that runs Claude Code sessions in parallel (Codex, Grok, Kimi Code and Antigravity too), each in a Docker sandbox with its own git worktree; sessions keep running after the browser closes and every change goes through per-hunk diff review |
+| 🔧 [madarco/agentbox](https://github.com/madarco/agentbox) | 600 | Runs Claude Code sessions in parallel (Codex and other agents too), each in an isolated container or VM on your Mac or in the cloud, with your skills, memories and subscription |
 | 🔧 [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 14k+ | Desktop app (macOS, Windows, Linux) that runs many Claude Code sessions in parallel git worktrees alongside Codex, Cursor and other agents, with an orchestrator agent splitting the work and a Kanban board tracking each PR through CI and review |
 | 🔧 [razzant/claudexor](https://github.com/razzant/claudexor) | 85 | Local-first control plane for Claude Code, Codex, Cursor, and OpenCode with profile-aware quota routing, multi-model review, and best-of-N runs |
 | 🔧 [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | 6.4k+ | Manage Claude Code, Aider, Codex, OpenCode, and Amp in a single TUI |
@@ -958,6 +964,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
+| 🔧 [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) | 84 | Generate Suno tracks or lyrics from Claude Code and query an existing task through the metered Ace Data Cloud API |
 | 🔧 [oraios/serena](https://github.com/oraios/serena) | 22k+ | Semantic retrieval and editing capabilities |
 | 🔧 [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 15k+ | Build n8n workflows with Claude |
 | 🔧 [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | 9.4k+ | Easiest way to interact with MCP servers |
@@ -1001,6 +1008,8 @@ Earlier in 2026:
 | 🔧 [ContextStream](https://contextstream.io) | Shared project context for Cursor, Claude Code, Codex, Grok ([MCP](https://mcp.contextstream.io/mcp), [OSS](https://github.com/contextstream/mcp-server)) |
 | 🔧 [Kleo](https://kleooai.com/video-generation-mcp) | AI video, image, voice and music generation from Claude Code (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro) and narrated 4K films; remote MCP (`claude mcp add --transport http kleo https://mcp.kleooai.com/mcp`), OAuth and paid credits |
 | 🔧 [LogBrew](https://logbrew.co/en/mcp-server) | Production errors, logs, and traces for Claude Code to read while it fixes a bug; remote MCP (`claude mcp add --transport http logbrew https://logbrew.co/mcp`), OAuth, generous free tier |
+| 🔧 [Unhidea Research MCP](https://unhidea.com/en/mcp) | Institutional equity research commentary, cross-bank briefings, live market flash, calendars, Congress trades, and SPX options stress for Claude Code via remote MCP (`claude mcp add --transport http unhidea https://mcp.unhidea.com/mcp`), OAuth 2.0 (`research:read`), paid membership |
+| 🔧 [Agnost AI](https://docs.agnost.ai/agnost-mcp-server) | An AI agent's production conversations, tool calls and failure patterns for Claude Code to query, and evals it can set up and run from chat; remote MCP (`claude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp`), OAuth, free plan |
 | 🔧 [Equibles](https://equibles.com/mcp) | US stock market data in Claude Code: financial statements and SEC filings, earnings-call transcripts, institutional (13F) and insider holdings, prices and options; remote MCP (`claude mcp add --transport http equibles https://mcp.equibles.com/mcp`), OAuth, free tier |
 
 ### Twitter/X Integration
@@ -1275,6 +1284,7 @@ Earlier in 2026:
 | 🔧 [nameforjt-afk/session-knowledge](https://github.com/nameforjt-afk/session-knowledge) | 307 | Turn your Claude Code session history into a searchable local knowledge base — 13 MCP tools, pure stdlib, nothing leaves your machine |
 | 🔧 [Avijit07x/claude-db](https://github.com/Avijit07x/claude-db) | 235 | Free, open-source memory for Claude Code. Your own database, no cloud, no subscription. |
 | 🔧 [anshulforyou/grandma](https://github.com/anshulforyou/grandma) | 118 | A memory layer for Claude Code that learns as you work. Persistent, per-context memory as plain markdown in your own git repo. No server, no telemetry. |
+| 🔧 [ReMynd](https://remyndai.com) | — | Desktop app for Mac and Windows that keeps a local, searchable record of your screen and calls; a CLI, a skill and a local stdio MCP server let Claude Code search that history |
 
 ### MCP Memory Servers
 
@@ -1302,6 +1312,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
+| 🔧 [alookai/alook](https://github.com/alookai/alook) | 1.6k+ | Open-source collaborative workspace connecting local Claude Code, Codex, and OpenCode agents into shared team channels with persistent memory |
 | 🔧 [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 42k+ | Unified AI access with Agent capabilities in one desktop app |
 | 🔧 [winfunc/opcode](https://github.com/winfunc/opcode) | 21k+ | GUI app and Toolkit - create custom agents, manage sessions |
 | 🔧 [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 28k+ | Cross-platform desktop All-in-One assistant for Claude Code, Codex & Gemini |
