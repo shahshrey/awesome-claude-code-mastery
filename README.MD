@@ -580,6 +580,7 @@ Earlier in 2026:
 | 🔧 [Eigenwise/eigenwise-toolshed](https://github.com/Eigenwise/eigenwise-toolshed) | 285 | Claude Code plugins for the work that keeps coming back: repo maps, conditional rules, ticketed parallel work, extra subscription models, local usage metrics, and… |
 | 🔧 [xai-org/grok-build-plugin-cc](https://github.com/xai-org/grok-build-plugin-cc) | 281 | Claude Code plugin that delegates reviews, rescue tasks, and session transfer to the Grok Build CLI |
 | 🔧 [safety-research/thimble](https://github.com/safety-research/thimble) | 117 | thimble is a Claude Code plugin for making sense of agent outputs |
+| 🔧 [SimplibotAI/mario-plugin](https://github.com/SimplibotAI/mario-plugin) | 53 | Claude Code plugin that tells the agent about breaches and flaws in the services and packages a project uses, and checks each alert against the code |
 
 ### Tutorials & Guides
 
