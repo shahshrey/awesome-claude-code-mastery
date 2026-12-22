@@ -1010,6 +1010,7 @@ Earlier in 2026:
 | 🔧 [LogBrew](https://logbrew.co/en/mcp-server) | Production errors, logs, and traces for Claude Code to read while it fixes a bug; remote MCP (`claude mcp add --transport http logbrew https://logbrew.co/mcp`), OAuth, generous free tier |
 | 🔧 [Unhidea Research MCP](https://unhidea.com/en/mcp) | Institutional equity research commentary, cross-bank briefings, live market flash, calendars, Congress trades, and SPX options stress for Claude Code via remote MCP (`claude mcp add --transport http unhidea https://mcp.unhidea.com/mcp`), OAuth 2.0 (`research:read`), paid membership |
 | 🔧 [Agnost AI](https://docs.agnost.ai/agnost-mcp-server) | An AI agent's production conversations, tool calls and failure patterns for Claude Code to query, and evals it can set up and run from chat; remote MCP (`claude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp`), OAuth, free plan |
+| 🔧 [QuickAds](https://www.quickads.ai/mcp) | Ad research from Claude Code on ads that already ran on Meta, TikTok, YouTube, Google and LinkedIn: search by brand or keyword, a brand's competitors, and any ad's breakdown and video transcript, plus image and video ad creation; remote MCP (`claude mcp add --transport http --scope user quickads https://api.brandbooster.ai/mcp-quickads`), OAuth, research free with an account, creation uses paid credits |
 
 ### Twitter/X Integration
 
