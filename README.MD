@@ -1343,6 +1343,7 @@ Earlier in 2026:
 | 🔧 [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) | 2.1k+ | Professional dev environment with spec-driven workflow, TDD, LSP |
 | 🔧 [nyatinte/ccexp](https://github.com/nyatinte/ccexp) | 252 | Interactive terminal for discovering, previewing, and managing config files |
 | 🔧 [smixs/awesome-claude-output-styles](https://github.com/smixs/awesome-claude-output-styles) | 148 | Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies |
+| 🔧 [taskade/cli](https://github.com/taskade/cli) | 0 | Official Taskade CLI: connects Claude Code to the hosted Taskade MCP server with `npx @taskade/cli plug claude-code` and shows the change first, and `doctor` shows why a connection fails; Taskade account required (MIT) |
 
 ### Usage Analytics & Monitoring
 
