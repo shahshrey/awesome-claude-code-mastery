@@ -1348,6 +1348,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
+| 🔧 [BarganConstantin/ccdeck](https://github.com/BarganConstantin/ccdeck) | 44 | Local dashboard for Claude Code and Codex CLI sessions, with waiting-for-input status, integrated terminals, live tool calls, cost and quota |
 | 🔧 [ccusage/ccusage](https://github.com/ccusage/ccusage) | 19k+ | CLI tool for analyzing Claude Code usage from local JSONL files |
 | 🔧 [Necmttn/ax](https://github.com/Necmttn/ax) | 31 | Local-first telemetry and memory graph for Claude Code, Codex, Pi, OpenCode, and Cursor sessions with recall, costs, skill/hook usage, dispatches, workflow extraction, dashboard, and MCP access |
 | 🔧 [alexeyw/lot-map](https://github.com/alexeyw/lot-map) | 752 | A live map beside the chat that shows what Claude Code is doing: tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 7 languages. |
