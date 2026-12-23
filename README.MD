@@ -1015,6 +1015,7 @@ Earlier in 2026:
 | 🔧 [Agnost AI](https://docs.agnost.ai/agnost-mcp-server) | An AI agent's production conversations, tool calls and failure patterns for Claude Code to query, and evals it can set up and run from chat; remote MCP (`claude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp`), OAuth, free plan |
 | 🔧 [Equibles](https://equibles.com/mcp) | US stock market data in Claude Code: financial statements and SEC filings, earnings-call transcripts, institutional (13F) and insider holdings, prices and options; remote MCP (`claude mcp add --transport http equibles https://mcp.equibles.com/mcp`), OAuth, free tier |
 | 🔧 [QuickAds](https://www.quickads.ai/mcp) | Ad research from Claude Code on ads that already ran on Meta, TikTok, YouTube, Google and LinkedIn: search by brand or keyword, a brand's competitors, and any ad's breakdown and video transcript, plus image and video ad creation; remote MCP (`claude mcp add --transport http --scope user quickads https://api.brandbooster.ai/mcp-quickads`), OAuth, research free with an account, creation uses paid credits |
+| 🔧 [Browz](https://gobrowz.com/integrations/ai-agents/claude-code?ref=gh-claude-code-mastery) | A separate browser profile for each Claude Code task, with its own cookies, fingerprint and proxy, and sign-ins handed to a person; local MCP server for the Browz desktop app (`claude mcp add browz -- npx -y @browz/mcp`), free plan |
 
 ### Twitter/X Integration
 
