@@ -344,7 +344,7 @@ Earlier in 2026:
 | 🔧 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 2.6k+ | Motion graphics and video skills for Claude Code: kinetic typography, explainers, data animation and lower thirds (MIT) |
 | 🔧 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 99k+ | Official HyperFrames skills and Claude Code plugin from HeyGen: write videos as HTML and render them to MP4 (Apache 2.0) |
 | 🔧 [magichourhq/skills](https://github.com/magichourhq/skills) | 20 | Official AI video, image, and audio generation skills from Magic Hour for Claude Code via Magic Hour MCP or API; requires a Magic Hour API key/account (MIT) |
-| 🔧 [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) | 1 | Official MartLLM skill: quote the hard maximum cost of one media request, then generate image, clip, track or voiceover inside that ceiling via MCP (MIT) |
+| 🔧 [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) | 1 | Official MartLLM skill: quote the hard maximum cost of one media request, then generate image, clip, track or voiceover inside that ceiling via MCP; paid, prepaid credit, requires a MartLLM API key (MIT) |
 | 🔧 [ops0-ai/oxid](https://github.com/ops0-ai/oxid) | 78 | Claude Code skill for planning and applying Terraform and OpenTofu with oxid: per-resource locks, stale-plan refusal, run history and SQL over state |
 
 ### Generators & Tools
@@ -1015,7 +1015,8 @@ Earlier in 2026:
 | 🔧 [Agnost AI](https://docs.agnost.ai/agnost-mcp-server) | An AI agent's production conversations, tool calls and failure patterns for Claude Code to query, and evals it can set up and run from chat; remote MCP (`claude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp`), OAuth, free plan |
 | 🔧 [Equibles](https://equibles.com/mcp) | US stock market data in Claude Code: financial statements and SEC filings, earnings-call transcripts, institutional (13F) and insider holdings, prices and options; remote MCP (`claude mcp add --transport http equibles https://mcp.equibles.com/mcp`), OAuth, free tier |
 | 🔧 [QuickAds](https://www.quickads.ai/mcp) | Ad research from Claude Code on ads that already ran on Meta, TikTok, YouTube, Google and LinkedIn: search by brand or keyword, a brand's competitors, and any ad's breakdown and video transcript, plus image and video ad creation; remote MCP (`claude mcp add --transport http --scope user quickads https://api.brandbooster.ai/mcp-quickads`), OAuth, research free with an account, creation uses paid credits |
-| 🔧 [Browz](https://gobrowz.com/integrations/ai-agents/claude-code?ref=gh-claude-code-mastery) | A separate browser profile for each Claude Code task, with its own cookies, fingerprint and proxy, and sign-ins handed to a person; local MCP server for the Browz desktop app (`claude mcp add browz -- npx -y @browz/mcp`), free plan |
+| 🔧 [Browz](https://gobrowz.com/integrations/ai-agents/claude-code) | A separate browser profile for each Claude Code task, with its own cookies, fingerprint and proxy, and sign-ins handed to a person; local MCP server for the Browz desktop app (`claude mcp add browz -- npx -y @browz/mcp`), free plan |
+| 🔧 [Health Vietnam](https://healthvietnam.com/en/ai-agent) | 60 validated clinical calculators, 52 health quiz methodologies, evidence-based medical guides across 8 languages, and a 134,700+ Vietnam medical & BHYT facility directory via zero-auth read-only remote MCP (`claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp`) and 5 CC-BY-4.0 skills (`healthvietnam/healthvietnam.com`), 100% free & Zero-PHI (educational reference only) |
 
 ### Twitter/X Integration
 
