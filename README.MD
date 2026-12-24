@@ -984,6 +984,7 @@ Earlier in 2026:
 | 🔧 [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) | 167 | Native macOS control panel for the Android Emulator with a built-in MCP server (18 tools) for Claude Code |
 | 🔧 [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) | 580 | Multi-market quantitative stock screener with a 14-tool read-only MCP server and T+N pattern replay |
 | 🔧 [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) | 55 | Local-first video editor with a built-in MCP server, so Claude Code can cut, caption and export on the same timeline you edit by hand |
+| 🔧 [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) | — | Zero-dependency MIT MCP server (stdio + Streamable HTTP) with 4 read-only tools for local PDF redaction/metadata leak auditing and querying 16 open voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures |
 
 #### MCP Resources
 
@@ -1017,7 +1018,6 @@ Earlier in 2026:
 | 🔧 [QuickAds](https://www.quickads.ai/mcp) | Ad research from Claude Code on ads that already ran on Meta, TikTok, YouTube, Google and LinkedIn: search by brand or keyword, a brand's competitors, and any ad's breakdown and video transcript, plus image and video ad creation; remote MCP (`claude mcp add --transport http --scope user quickads https://api.brandbooster.ai/mcp-quickads`), OAuth, research free with an account, creation uses paid credits |
 | 🔧 [Browz](https://gobrowz.com/integrations/ai-agents/claude-code) | A separate browser profile for each Claude Code task, with its own cookies, fingerprint and proxy, and sign-ins handed to a person; local MCP server for the Browz desktop app (`claude mcp add browz -- npx -y @browz/mcp`), free plan |
 | 🔧 [Health Vietnam](https://healthvietnam.com/en/ai-agent) | 60 validated clinical calculators, 52 health quiz methodologies, evidence-based medical guides across 8 languages, and a 134,700+ Vietnam medical & BHYT facility directory via zero-auth read-only remote MCP (`claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp`) and 5 CC-BY-4.0 skills (`healthvietnam/healthvietnam.com`), 100% free & Zero-PHI (educational reference only) |
-| 🔧 [Sophon-LLC/sophon-mcp](https://github.com/Sophon-LLC/sophon-mcp) | — | Zero-dependency MIT MCP server (stdio + Streamable HTTP) with 4 read-only tools for local PDF redaction/metadata leak auditing and querying 16 open voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures (MIT) |
 
 ### Twitter/X Integration
 
