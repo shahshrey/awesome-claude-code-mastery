@@ -305,7 +305,6 @@ Earlier in 2026:
 |------------|-------|-------------|
 | 📚 [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 37k+ | 300+ agent skills compatible with Claude Code, Codex, and more |
 | 📚 [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) | 7.5k+ | Curated list of Claude Skills |
-| 📚 [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 37k+ | Awesome collection of Claude Skills and resources |
 | 📚 [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) | 3k+ | Skills for AI coding agents (Claude, Codex, Copilot, VS Code) |
 
 ### Core Libraries
