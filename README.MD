@@ -983,6 +983,7 @@ Earlier in 2026:
 | 🔧 [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) | 167 | Native macOS control panel for the Android Emulator with a built-in MCP server (18 tools) for Claude Code |
 | 🔧 [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) | 580 | Multi-market quantitative stock screener with a 14-tool read-only MCP server and T+N pattern replay |
 | 🔧 [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) | 55 | Local-first video editor with a built-in MCP server, so Claude Code can cut, caption and export on the same timeline you edit by hand |
+| 🔧 [Sophon-LLC/sophon-mcp](https://github.com/Sophon-LLC/sophon-mcp) | 0 | Zero-dependency MIT MCP server (stdio + Streamable HTTP) with 4 read-only tools for local PDF redaction/metadata leak auditing and querying 16 open voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures |
 
 #### MCP Resources
 
