@@ -233,6 +233,7 @@ Earlier in 2026:
 | 📚 [itsdecodingai/building-a-coding-agent-from-scratch-course](https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course) | 1.3k+ | Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles, 6 videos, 1 codebase. |
 | 📚 [justxor/claude-code-pro-course](https://github.com/justxor/claude-code-pro-course) | 352 | Claude Code PRO — полный курс и гайд на русском: CLAUDE.md, settings, skills, subagents, hooks, MCP, плагины, CI. 8 лабораторных, библиотека промптов и готовый… |
 | 📚 [ai-hero-dev/ai-coding-crash-course](https://github.com/ai-hero-dev/ai-coding-crash-course) | 221 | Exercise repo for the AI Coding Crash Course with Claude Code (aihero.dev) |
+| 📚 [lsszz2100/Claude_100](https://github.com/lsszz2100/Claude_100) | 68 | Open-source Claude Code handbook: 100 chapters from setup to agents, MCP, skills and hooks (Korean, with an English README) |
 
 ### Deep Dives & Case Studies
 
