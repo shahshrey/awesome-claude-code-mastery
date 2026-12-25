@@ -1374,6 +1374,7 @@ Earlier in 2026:
 
 | Repository | Stars | Description |
 |------------|-------|-------------|
+| 🔧 [donkruger/Kanban](https://github.com/donkruger/Kanban) | 147 | Kanban Pro: desktop Markdown project manager that runs Claude Code from a ticket and briefs each session with that ticket's context (free, closed source) |
 | 🔧 [fynnfluegge/agtx](https://github.com/fynnfluegge/agtx) | 455 | Autonomous multi-session spec-driven AI coding orchestration in the terminal |
 | 🔧 [therealarthur/myrlin-workbook](https://github.com/therealarthur/myrlin-workbook) | 262 | Workspace manager with embedded terminals and drag-and-drop organization |
 
