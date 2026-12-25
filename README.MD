@@ -214,6 +214,7 @@ Earlier in 2026:
 
 ### Best Practices & Guides
 
+- 📗 [CLAUDE.md vs AGENTS.md: which file each agent reads](https://orbi.build/blog/claude-md-vs-agents-md/)
 - 📗 [Cooking with Claude Code: The Complete Guide - Sid Bharath](https://www.siddharthbharath.com/claude-code-the-complete-guide/)
 - 📗 [The Claude Code Complete Guide: Learn Vibe-Coding & Agentic AI](https://natesnewsletter.substack.com/p/the-claude-code-complete-guide-learn)
 - 📗 [The Ultimate Claude Code Guide: Every Hidden Trick, Hack, and Power Feature](https://dev.to/holasoymalva/the-ultimate-claude-code-guide-every-hidden-trick-hack-and-power-feature-you-need-to-know-2l45)
