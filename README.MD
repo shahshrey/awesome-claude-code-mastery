@@ -1324,6 +1324,7 @@ Earlier in 2026:
 |------------|-------|-------------|
 | 🔧 [alookai/alook](https://github.com/alookai/alook) | 1.6k+ | Open-source collaborative workspace connecting local Claude Code, Codex, and OpenCode agents into shared team channels with persistent memory |
 | 🔧 [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 42k+ | Unified AI access with Agent capabilities in one desktop app |
+| 🔧 [dspv/caprock](https://github.com/dspv/caprock) | 70 | Desktop app for macOS, Windows and Linux showing Claude Code, Codex and OpenCode sessions from linked computers in one window, with replies from a phone |
 | 🔧 [winfunc/opcode](https://github.com/winfunc/opcode) | 21k+ | GUI app and Toolkit - create custom agents, manage sessions |
 | 🔧 [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 28k+ | Cross-platform desktop All-in-One assistant for Claude Code, Codex & Gemini |
 | 🔧 [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | 8.4k+ | Mobile and Web UI for Claude Code — manage sessions and projects remotely |
