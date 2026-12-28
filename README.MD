@@ -1003,6 +1003,7 @@ Earlier in 2026:
 
 | Server | Description |
 |--------|-------------|
+| 🔧 [Agent Parts](https://agentparts.dev/data/mcp) | Find MCP servers by authentication method and check read-only options against vendor docs from Claude Code. Two read-only tools, no API key. |
 | 🔧 [GitHub MCP Server](https://www.dronahq.com/top-claude-mcp-server/) | Official GitHub integration |
 | 🔧 [Notion MCP Server](https://zapier.com/blog/claude-mcp-servers/) | Connect to Notion workspaces |
 | 🔧 [HubSpot MCP Server](https://zapier.com/blog/claude-mcp-servers/) | CRM integration |
