@@ -1011,6 +1011,7 @@ Earlier in 2026:
 |--------|-------------|
 | 🔧 [Agent Parts](https://agentparts.dev/data/mcp) | Find MCP servers by authentication method and check read-only options against vendor docs from Claude Code. Two read-only tools, no API key. |
 | 🔧 [Altworthy MCP Server](https://altworthy.com/agents) | Find alternatives to Big Tech apps in Claude Code and compare ownership, price and license with dated sources. Lookups are free without an account. |
+| 🔧 [BlenderAPI](https://blenderapi.com/mcp) | Inspect `.blend` files, estimate costs and render frames with Blender Cycles from Claude Code over remote HTTP MCP. Paid renders require an upfront spending cap. |
 | 🔧 [GitHub MCP Server](https://www.dronahq.com/top-claude-mcp-server/) | Official GitHub integration |
 | 🔧 [Notion MCP Server](https://zapier.com/blog/claude-mcp-servers/) | Connect to Notion workspaces |
 | 🔧 [HubSpot MCP Server](https://zapier.com/blog/claude-mcp-servers/) | CRM integration |
