@@ -1250,6 +1250,7 @@ Earlier in 2026:
 | 🔧 [TrueFoundry AI Gateway](https://www.truefoundry.com/docs/ai-gateway/claude-code) | — | TrueFoundry AI gateway integration with Claude Code |
 | 🔧 [Conductor](https://docs.conductor.build/guides/providers) | — | Claude Code GUI app with built-in env var panel for OpenRouter, Bedrock, Vertex, Vercel AI Gateway, Azure, and GLM |
 | 🔧 [Tokens On Me](https://tokens-on.me/help/claude-code) | — | Hosted gateway for workshops, courses, and hackathons: each participant runs Claude Code with their own token, budget, and end date on the organizer's provider API key; account required, first allowance without a service fee, then paid |
+| 🔧 [Teapot Router](https://teapotrouter.com/en/docs/client-setup) | — | Hosted gateway for Claude Code with Claude and GPT models only: connect via `ANTHROPIC_BASE_URL`, pay as you go with a cost record for every request |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
 
