@@ -802,7 +802,7 @@ Earlier in 2026:
 | 🔧 [Onepilot](https://onepilotapp.com) | — | iOS and iPadOS SSH client for running Claude Code, Codex CLI, and other terminal coding agents on a remote machine |
 | 🔧 [techjarves/Mobile-Harness](https://github.com/techjarves/Mobile-Harness) | 932 | Claude Code on Android:  AI-powered mobile coding IDE for Android — chat with a coding agent, run Linux commands, edit files, review diffs, and preview web apps… |
 | 🔧 [AkaraChen/cc-remote](https://github.com/AkaraChen/cc-remote) | 392 | Claude Code with the model on a remote host and the tools on your machine |
-| 🔧 [makushingu/harness-maxxing](https://github.com/makushingu/harness-maxxing) | 227 | Self-hosted web control room for Claude Code: persistent sessions, memory, scheduled jobs, Telegram and voice on your own server. Free and fair source (source-available). |
+| 🔧 [makushingu/harness-maxxing](https://gitlab.com/makushingu/harness-maxxing) | — | Self-hosted web control room for Claude Code: persistent sessions, memory, scheduled jobs, Telegram and voice on your own server. Free and open source (AGPL-3.0). |
 | 🔧 [gal064/muxflow](https://github.com/gal064/muxflow) | 125 | Remote-first tmux IDE with Claude Code notifications on desktop and Android, voice replies, and screenshot paste over SSH |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" width="100%">
@@ -1217,9 +1217,7 @@ Earlier in 2026:
 
 #### Tutorials & Guides
 
-- 📗 [How to Use Claude Code with Bedrock, Vertex AI and Anthropic — Portkey](https://portkey.ai/blog/how-to-use-claude-code-with-bedrock-vertex-ai-and-anthropic) — Production multi-provider routing with intelligent failover
-- 📗 [Claude Code Best Practices for Enterprise Teams — Portkey](https://portkey.ai/blog/claude-code-best-practices-for-enterprise-teams/) — Credential hierarchy, per-team rate limits, provider switching, observability
-- 📗 [Bringing Control and Visibility to Claude Code with an AI Gateway — Portkey](https://portkey.ai/blog/control-and-visibility-to-claude-code/) — Org-level governance with Portkey gateway
+- 📗 [Claude Code with Bedrock, Vertex AI and Anthropic — Portkey Docs](https://docs.portkey.ai/docs/integrations/libraries/claude-code) — Production multi-provider routing with intelligent failover
 - 📗 [How to Use Claude Code with Any Model via Bifrost — Maxim](https://www.getmaxim.ai/articles/how-to-use-claude-code-with-any-model-or-provider-using-bifrost/) — ANTHROPIC_BASE_URL → Bifrost, model tier overrides, MCP integration
 - 📗 [Best LLM Gateways for Claude Code Multi-Model Routing — Maxim](https://www.getmaxim.ai/articles/best-llm-gateways-for-claude-code-multi-model-routing/) — Comparison of Bifrost, LiteLLM, Portkey, Cloudflare AI Gateway, Kong
 - 📗 [Best Enterprise AI Gateway for Scaling Claude Code in 2026 — DEV.to](https://dev.to/pranay_batta/best-enterprise-ai-gateway-for-scaling-claude-code-in-2026-2jn2) — Performance benchmarks and feature comparison
@@ -1246,7 +1244,7 @@ Earlier in 2026:
 
 | Repository / Tool | Stars | Description |
 |-------------------|-------|-------------|
-| 🔧 [Portkey AI Gateway](https://portkey.ai/for/claude-code) | — | Enterprise AI gateway with observability, governance, and reliability across Bedrock, Vertex AI, and Anthropic |
+| 🔧 [Portkey AI Gateway](https://docs.portkey.ai/docs/product/coding-agent) | — | Enterprise AI gateway with observability, governance, and reliability across Bedrock, Vertex AI, and Anthropic |
 | 🔧 [Bifrost by Maxim](https://docs.getbifrost.ai/) | — | Open-source enterprise AI gateway; 20+ providers, sub-11 microsecond latency, Prometheus/OTel telemetry, virtual keys |
 | 🔧 [Vercel AI Gateway](https://vercel.com/docs/ai-gateway/agent-quickstart) | — | Route Claude Code through Vercel AI Gateway via `ANTHROPIC_BASE_URL=https://ai-gateway.vercel.sh` |
 | 🔧 [Zuplo AI Gateway](https://zuplo.com/docs/ai-gateway/integrations/claude-code) | — | Route Claude Code through Zuplo's AI Gateway via `settings.json` env config |

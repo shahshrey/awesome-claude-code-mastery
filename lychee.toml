@@ -1,0 +1,6 @@
+exclude = [
+  # GitHub returns 404 for every stargazers page to signed-out visitors.
+  '^https://github\.com/[^/]+/[^/]+/stargazers$',
+  # Live MCP endpoint: it answers 405 to the GET a link checker sends and 401 to a POST without a token.
+  '^https://mcp\.contextstream\.io/mcp$',
+]
