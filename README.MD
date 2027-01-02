@@ -1218,6 +1218,7 @@ Earlier in 2026:
 #### Tutorials & Guides
 
 - 📗 [Claude Code with Bedrock, Vertex AI and Anthropic — Portkey Docs](https://docs.portkey.ai/docs/integrations/libraries/claude-code) — Production multi-provider routing with intelligent failover
+- 📗 [Bringing Control and Visibility to Claude Code with an AI Gateway — Portkey](https://dev.to/drishti_portkey/bringing-control-and-visibility-to-claude-code-with-an-ai-gateway-2dnf) — Org-level governance with Portkey gateway
 - 📗 [How to Use Claude Code with Any Model via Bifrost — Maxim](https://www.getmaxim.ai/articles/how-to-use-claude-code-with-any-model-or-provider-using-bifrost/) — ANTHROPIC_BASE_URL → Bifrost, model tier overrides, MCP integration
 - 📗 [Best LLM Gateways for Claude Code Multi-Model Routing — Maxim](https://www.getmaxim.ai/articles/best-llm-gateways-for-claude-code-multi-model-routing/) — Comparison of Bifrost, LiteLLM, Portkey, Cloudflare AI Gateway, Kong
 - 📗 [Best Enterprise AI Gateway for Scaling Claude Code in 2026 — DEV.to](https://dev.to/pranay_batta/best-enterprise-ai-gateway-for-scaling-claude-code-in-2026-2jn2) — Performance benchmarks and feature comparison
