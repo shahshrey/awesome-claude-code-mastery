@@ -21,7 +21,7 @@ uv run --no-project --with cmarkgfm python scripts/build_site.py
 lychee --no-progress --max-retries 2 --accept '100..=103,200..=299,403,429' --exclude '^https://github\.com/[^/]+/[^/]+/stargazers$' ./README.MD
 ```
 
-If the link check fails, run it on `main` too, to see whether your change caused it. 403 and 429 count as a pass, so open those pages yourself. In CI, dead links open an issue instead of failing the check.
+If the link check fails, run it on `main` too, to see whether your change caused it. 403 and 429 count as a pass, so open those pages yourself. In CI, dead links do not fail the check, and the step that should open an issue for them does not run. Read the job log or run the command yourself.
 
 ## Rules
 
